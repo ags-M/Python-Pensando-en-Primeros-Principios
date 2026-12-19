@@ -23,9 +23,9 @@ ________________________________________________________________________________
 estructurada en **20 lecciones** y **3 niveles de complejidad**, alineada al curso «De cero a experto».
 
 ### 📚 Estructura del Aprendizaje
-- 🟢 **Nivel Inicial (Lecciones 1-9)**: Fundamentos, sintaxis, estructuras de control y colecciones (listas, tuplas, diccionarios, sets).
-- 🟡 **Nivel Intermedio (Lecciones 10-15)**: Funciones, programación funcional, módulos, POO (clases, herencia, polimorfismo) y mini-proyectos.
-- 🔴  **Nivel Avanzado (Lecciones 16-20)**: Manejo de errores, archivos, decoradores, asincronía, tests con `pytest` y proyectos integradores.
+- 🟢 **Nivel Inicial**: Fundamentos, sintaxis, estructuras de control y colecciones (listas, tuplas, diccionarios, sets).
+- 🟡 **Nivel Intermedio**: Funciones, programación funcional, módulos, POO (clases, herencia, polimorfismo) y mini-proyectos.
+- 🔴  **Nivel Avanzado**: Manejo de errores, archivos, decoradores, asincronía, tests con `pytest` y proyectos integradores.
 
 > *"La práctica es lo que fija el conocimiento. Una sola pasada no alcanza."*
 > 
