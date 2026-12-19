@@ -22,7 +22,7 @@ ________________________________________________________________________________
 ¡Bienvenido! Este repositorio documenta mi progreso y práctica en Python, siguiendo una metodología 
 estructurada en **20 lecciones** y **3 niveles de complejidad**, alineada al curso «De cero a experto».
 
-### 📚 Estructura del Aprendizaje
+### 📚 Estructura del Aprendizaje en conjunto con Analisis de Datos
 - 🟢 **Nivel Inicial**: Fundamentos, sintaxis, estructuras de control y colecciones (listas, tuplas, diccionarios, sets).
 - 🟡 **Nivel Intermedio**: Funciones, programación funcional, módulos, POO (clases, herencia, polimorfismo) y mini-proyectos.
 - 🔴  **Nivel Avanzado**: Manejo de errores, archivos, decoradores, asincronía, tests con `pytest` y proyectos integradores.
