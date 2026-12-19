@@ -146,7 +146,9 @@ ________________________________________________________________________________
 
 - Utilizo LINUX-GNU como Sistema Operativo.
 - 
--  <img width="50" height="50" alt="linux" src="https://github.com/user-attachments/assets/a9b2c341-1016-499b-9f57-fc7b1f506648" /> <img width="50" height="40" alt="The_GNU_logo" src="https://github.com/user-attachments/assets/2ee57c70-6525-43a8-afde-55c53e3ead76" />
+-  <img width="50" height="50" alt="linux" src="https://github.com/user-attachments/assets/a9b2c341-1016-499b-9f57-fc7b1f506648" />
+-
+-  <img width="50" height="40" alt="The_GNU_logo" src="https://github.com/user-attachments/assets/2ee57c70-6525-43a8-afde-55c53e3ead76" />
 
 
 <img width="199" height="115" alt="registro linux" src="https://github.com/user-attachments/assets/f2aabd00-b7e3-4094-b5b7-afc17d8d4466" />
@@ -154,7 +156,9 @@ ________________________________________________________________________________
 
 
 <img width="96" height="96" alt="icons8-debian-96" src="https://github.com/user-attachments/assets/d68d865f-2b6c-4934-8ddf-bf25c6e2ea9e" />
+
 - [Debian](https://www.debian.org/index.es.html)
+- 
  🐧💻 Distribución: Debian Trixie -13- 
 
 
