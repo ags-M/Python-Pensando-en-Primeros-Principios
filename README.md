@@ -145,7 +145,7 @@ ________________________________________________________________________________
 
 - Utilizo GNU-LINUX como Sistema Operativo.
 <img width="72" height="72" alt="The_GNU_logo" src="https://github.com/user-attachments/assets/465e4de7-5f3f-4dee-ba18-ea6c7b8ebbe2" />
-<img width="120" height="99" alt="linux" src="https://github.com/user-attachments/assets/47b59eff-1719-4d02-9985-7a1e3177c3a0" />
+<img width="110" height="99" alt="linux" src="https://github.com/user-attachments/assets/47b59eff-1719-4d02-9985-7a1e3177c3a0" />
 
 
 
