@@ -8,8 +8,10 @@ hasta la creación de herramientas de análisis de datos para el sector salud. �
 ## 👨‍⚕️ Sobre mí
 Soy Médico (UBA) con una Maestría en Neonatología (UCV) y una Maestría en Psicología Cognitiva (UBA). 
 Actualmente estoy ampliando mis habilidades aprendiendo Python para aplicar análisis de datos, automatización y 
-modelos cognitivos. Ademas estoy abordando conjuntamente el desarrollo de programación 
-con Inteligencia Artificial, es decir con Agentes, dentro de [OpenCode.](https://opencode.ai/es)
+modelos cognitivos. Todo esto es una ruta de aprendizaje para llegar a manejar mas allá del lenguaje de programación Python
+Analisis de Datos, SQL y otros temas. Asimismo estoy abordando conjuntamente el desarrollo de programación 
+con Inteligencia Artificial, es decir con Agentes, dentro de [OpenCode.](https://opencode.ai/es), pero sin olvidar
+los Primeros Principios, como se explica en 
 
  **Metodología:** First Principles Thinking (Pensamiento de Primeros Principios) aplicado al desarrollo de software.
   
