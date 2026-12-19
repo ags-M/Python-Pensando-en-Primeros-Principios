@@ -11,7 +11,7 @@ Actualmente estoy ampliando mis habilidades aprendiendo Python para aplicar aná
 modelos cognitivos. Todo esto es una ruta de aprendizaje para llegar a manejar mas allá del lenguaje de programación Python
 Analisis de Datos, SQL y otros temas. Asimismo estoy abordando conjuntamente el desarrollo de programación 
 con Inteligencia Artificial, es decir con Agentes, dentro de [OpenCode.](https://opencode.ai/es), pero sin olvidar
-los Primeros Principios, como se explica en 
+los Primeros Principios, como se explica en [Logica de Programacion](https://github.com/ags-M/Python-Pensando-en-Primeros-Principios/blob/main/00_Logica_de_Programacion/teorico.md)
 
  **Metodología:** First Principles Thinking (Pensamiento de Primeros Principios) aplicado al desarrollo de software.
   
