@@ -153,8 +153,7 @@ ________________________________________________________________________________
 
 
 
-<img width="96" height="96" alt="icons8-debian-96" src="https://github.com/user-attachments/assets/24de2316-780e-4b52-84ab-5ddcdae73e35" />
-
+<img width="96" height="96" alt="icons8-debian-96" src="https://github.com/user-attachments/assets/d68d865f-2b6c-4934-8ddf-bf25c6e2ea9e" />
 - [Debian](https://www.debian.org/index.es.html)
  🐧💻 Distribución: Debian Trixie -13- 
 
