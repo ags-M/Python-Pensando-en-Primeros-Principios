@@ -174,5 +174,56 @@ EFECTO: La lista numeros se ordena (cambia internamente).
 VALOR DEVUELTO: El método devuelve None (no devuelve la lista ordenada).
 
 La variable captura solo el valor devuelto, no el efecto.
+____________________________________________________________________________________
 
+
+📚 Teoría: ¿Qué hace pop()?
+
+pop() hace dos cosas a la vez:
+Elimina un elemento de la lista (por su índice).
+Devuelve ese elemento eliminado (para que lo puedas guardar en una variable o usarlo).
 """
+
+elemento = lista.pop()        # sin argumento → elimina el último
+elemento = lista.pop(i)       # con índice i → elimina el elemento en la posición i
+
+#! Detalle clave: pop() trabaja con índices, no con valores. Si querés eliminar por valor, usás remove().
+
+#* Caso 1: pop() sin argumento (elimina el último)
+
+frutas = ["manzana", "banana", "pera", "uva"]
+ultima = frutas.pop()      # elimina "uva" y la guarda en 'ultima'
+print(ultima)              # "uva"
+print(frutas)              # ["manzana", "banana", "pera"]
+
+#* Caso 2: pop(i) con índice específico
+
+numeros = [10, 20, 30, 40, 50]
+x = numeros.pop(2)         # elimina el elemento en el índice 2 (que es 30)
+print(x)                   # 30
+print(numeros)             # [10, 20, 40, 50]
+
+#* Caso 3: usar pop() dentro de una expresión 
+
+pila = [1, 2, 3, 4]
+
+print(pila.pop())          # imprime 4 y lo elimina por ser el ultimo
+print(pila)                # [1, 2, 3]
+
+#* Caso 4: usar pop() para vaciar una lista poco a poco
+
+cola = ["A", "B", "C"]
+while cola:
+    print(cola.pop(0))     # siempre saca el primero (índice 0)
+# imprime: A, B, C
+# al final cola queda [] lista vacia
+
+#! EJemplo diferencia con pop y remove:
+
+lista = [10, 20, 30, 20]
+
+lista.pop(1)        # elimina el elemento en índice 1 → 20
+# lista queda: [10, 30, 20] , ademas pop() modifica la lista original 
+
+lista.remove(20)    # elimina la PRIMERA aparición del valor 20
+# lista queda: [10, 30]
