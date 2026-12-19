@@ -79,12 +79,6 @@ while lista:
     print(f"Iteracion: {contador} --> Imprime el ultimo elemento que sacas de la lista {ultimo}")
 print(f"La lista quedo como: {lista} vacía, al sacar todos los elementos con pop()")
 
-
-
-
-
-
-
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 

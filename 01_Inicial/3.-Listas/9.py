@@ -1,0 +1,23 @@
+"""
+============================================================
+  BLOQUE 8 — reverse() : invertir el orden  (ej. 36 a 40)
+============================================================
+
+36. Dada `lista = [1, 2, 3, 4, 5]`, usá .reverse() para
+    invertir el orden. Mostrá la lista.
+
+37. Dada `palabras = ['hola', 'mundo', 'python']`, usá
+    .reverse() para invertirla. Mostrá la lista.
+
+38. Dada `nums = [10, 20, 30, 40, 50]`, usá .reverse() dos
+    veces seguidas. Mostrá la lista. ¿Qué pasó? Anotalo en
+    un comentario.
+
+39. Dada `letras = ['a', 'b', 'c', 'd', 'e']`, primero
+    ordenala con .sort() y luego invertila con .reverse().
+    Mostrá la lista final.
+
+40. Dada `nums = [3, 1, 4, 1, 5, 9, 2, 6]`, usá .reverse()
+    SIN ordenar antes. Mostrá la lista. ¿En qué se diferencia
+    de ordenar de mayor a menor? Anotalo en un comentario.
+"""
