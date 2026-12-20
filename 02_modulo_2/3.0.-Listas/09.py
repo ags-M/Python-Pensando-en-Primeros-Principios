@@ -18,8 +18,6 @@ palabras = ['hola', 'mundo', 'python']
 palabras.reverse()
 print(f"Estoy usando reverse y la lista palabras quedo asi: {palabras}")
 
-
-
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
@@ -28,6 +26,11 @@ print("-" * 30)
     veces seguidas. Mostrá la lista. ¿Qué pasó? Anotalo en
     un comentario.
 """
+nums = [10, 20, 30, 40, 50]
+nums.reverse()
+nums.reverse() #! aplique 
+print(f"use dos veces reverse y la lista nums quedo asi: {nums}")
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
