@@ -40,9 +40,9 @@ print("-" * 30)
     Mostrá la lista final.
 """
 letras = ['f', 'b', 'c', 'd','a', 'e']
-letras.sort()
+letras.sort() #~ Ordena la lista
 print(letras)
-letras.reverse()
+letras.reverse() #~ Invierte el orden de la lista
 print(letras)
 
 #--------------------------------------------
