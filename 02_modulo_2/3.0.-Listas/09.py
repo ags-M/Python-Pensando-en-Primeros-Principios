@@ -35,10 +35,16 @@ print(f"use dos veces reverse y la lista nums quedo asi: {nums}")
 print("-" * 30)
 #-------------------------------------------- 
 """
-39. Dada `letras = ['a', 'b', 'c', 'd', 'e']`, primero
+39. Dada `letras = ['f', 'b', 'c', 'd','a', 'e']`, primero
     ordenala con .sort() y luego invertila con .reverse().
     Mostrá la lista final.
 """
+letras = ['f', 'b', 'c', 'd','a', 'e']
+letras.sort()
+print(letras)
+letras.reverse()
+print(letras)
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
@@ -47,6 +53,9 @@ print("-" * 30)
     SIN ordenar antes. Mostrá la lista. ¿En qué se diferencia
     de ordenar de mayor a menor? Anotalo en un comentario.
 """
+nums = [3, 1, 4, 1, 5, 9, 2, 6]
+nums.reverse() #^ REVERSE NO ORDENA LA LISTA "solo la invierte"
+print(nums)
 
 #--------------------------------------------
 print("-" * 30)
