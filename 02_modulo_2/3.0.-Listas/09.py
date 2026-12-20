@@ -28,7 +28,7 @@ print("-" * 30)
 """
 nums = [10, 20, 30, 40, 50]
 nums.reverse()
-nums.reverse() #! aplique 
+nums.reverse() #! aplique dos veces reverse y me da la lista original
 print(f"use dos veces reverse y la lista nums quedo asi: {nums}")
 
 #--------------------------------------------
