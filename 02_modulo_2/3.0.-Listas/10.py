@@ -11,6 +11,14 @@ print("-" * 30)
 41. Dada `lista = [10, 20, 30, 40, 50]`, usá len() para
     mostrar cuántos elementos tiene.
 """
+lista = [10, 20, 30, 40, 50]
+cantidad = len(lista)
+print(f"La lista tiene: {cantidad} elementos")
+
+
+
+
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
