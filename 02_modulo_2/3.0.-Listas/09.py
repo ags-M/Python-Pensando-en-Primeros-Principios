@@ -1,8 +1,4 @@
 
-#--------------------------------------------
-print("-" * 30)
-#-------------------------------------------- 
-
 """
 ============================================================
   BLOQUE 8 — reverse() : invertir el orden  (ej. 36 a 40)
@@ -18,6 +14,12 @@ print("-" * 30)
 37. Dada `palabras = ['hola', 'mundo', 'python']`, usá
     .reverse() para invertirla. Mostrá la lista.
 """
+palabras = ['hola', 'mundo', 'python']
+palabras.reverse()
+print(f"Estoy usando reverse y la lista palabras quedo asi: {palabras}")
+
+
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
