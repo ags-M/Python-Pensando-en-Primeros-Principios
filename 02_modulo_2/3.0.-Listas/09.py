@@ -7,6 +7,7 @@
 36. Dada `lista = [1, 2, 3, 4, 5]`, usá .reverse() para
     invertir el orden. Mostrá la lista.
 """
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
@@ -56,7 +57,6 @@ print("-" * 30)
 nums = [3, 1, 4, 1, 5, 9, 2, 6]
 nums.reverse() #^ REVERSE NO ORDENA LA LISTA "solo la invierte"
 print(nums)
-
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
