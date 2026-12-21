@@ -1,59 +1,100 @@
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
 """
 ============================================================
+# ANÁLISIS DE DATOS - NIVEL INICIAL
   EJERCICIOS DE ANÁLISIS DE DATOS CON LISTAS
   Curso: De cero a experto · 40 ejercicios (41 al 80)
-  Autor: Alejandro | Corregido por NOVA
-  
   Objetivo: usar listas para procesar datos reales, calcular
   estadísticas básicas, filtrar, contar y detectar patrones.
-  Todo con Python puro (sin pandas ni numpy).
-============================================================
-
-
+  #! Todo con Python puro (sin pandas ni numpy).
+  # ============================================================
+  
 BLOQUE 1 — Estadística descriptiva básica (41 a 50)
 ----------------------------------------------------
 41. Dada `temps = [36.5, 37.0, 36.8, 37.2, 36.9, 37.1, 36.7,
     37.3, 36.6, 37.0]` (temperaturas corporales en °C):
     calculá el promedio con un for y un acumulador, y dividí
     por len(). Mostrá el resultado con 2 decimales.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 42. Con la misma lista `temps`, calculá la temperatura mínima
     y la máxima usando un for (sin usar min() ni max()).
     Mostrá ambos valores.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 43. Calculá el **rango** de la lista `temps` (máximo - mínimo).
     Usá min() y max() esta vez. Mostrá el resultado.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 44. Dada `pesos = [1.2, 1.5, 0.9, 2.1, 1.8, 1.3, 1.6, 1.4,
     1.7, 1.1]` (pesos en kg de recién nacidos):
     calculá el promedio y mostrá cuántos bebés pesan más que
     el promedio y cuántos pesan menos.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 45. Calculá la **mediana** de `pesos`: ordená la lista con
     sorted(), y si tiene cantidad par de elementos, la mediana
     es el promedio de los dos del medio. Mostrá el resultado.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 46. Dada `notas = [8, 7, 9, 6, 10, 5, 8, 7, 9, 6, 8, 7]`:
     calculá el promedio, la nota más alta y la más baja.
     Mostrá los tres valores.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 47. Calculá la **varianza** de `notas`: para cada nota, restale
     el promedio y elevá al cuadrado; sumá todos esos valores y
     dividí por la cantidad de notas. Mostrá el resultado.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 48. Calculá el **desvío estándar** de `notas`: es la raíz
     cuadrada de la varianza. Usá `math.sqrt()` (necesitás hacer
     `import math` arriba). Mostrá el resultado con 2 decimales.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 49. Dada `edades = [25, 30, 28, 35, 42, 27, 31, 29, 33, 38]`:
     calculá el promedio y mostrá cuántas edades están dentro
     del rango [promedio - desvío, promedio + desvío].
     (Pista: usá math.sqrt para el desvío.)
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 50. Normalizá la lista `edades` al rango [0, 1]: para cada
     valor x, calculá (x - min) / (max - min). Guardá los
     resultados en una nueva lista `edades_norm` y mostrala.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 
 BLOQUE 2 — Filtrado y selección de datos (51 a 60)
 --------------------------------------------------
@@ -61,135 +102,239 @@ BLOQUE 2 — Filtrado y selección de datos (51 a 60)
     220, 60]` (ventas diarias en pesos):
     creá una lista `altas` con las ventas mayores a 150.
     Mostrala.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 52. Con la misma `ventas`, creá una lista `bajas` con las
     ventas menores o iguales a 100. Mostrala.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 53. Dada `temps = [36.5, 37.0, 38.2, 36.8, 39.1, 37.2, 36.9,
     38.5, 37.1, 36.6]`:
     creá una lista `fiebre` con las temperaturas mayores o
     iguales a 38.0. Mostrá cuántos casos de fiebre hay.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 54. Dada `edades = [12, 45, 8, 34, 67, 3, 22, 17, 55, 14]`:
     separá en dos listas: `menores` (edad < 18) y `adultos`
     (edad >= 18). Mostrá ambas.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 55. Dada `productos = ['leche', 'pan', 'gaseosa', 'arroz',
     'gaseosa', 'pan', 'leche', 'gaseosa']`:
     creá una lista `unicos` que contenga cada producto una
     sola vez, en el orden en que aparecen por primera vez.
     (Pista: usá `if producto not in unicos`.)
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 56. Dada `nums = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]`:
     creá una lista `pares` con los números pares y otra
     `impares` con los impares. Usá el operador módulo `%`.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 57. Dada `palabras = ['hola', 'mundo', 'python', 'es',
     'genial', 'listas', 'ok']`:
     creá una lista `largas` con las palabras de 5 o más
     letras. Mostrala.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 58. Dada `pesos = [1.2, 1.5, 0.9, 2.1, 1.8, 1.3, 1.6, 1.4,
     1.7, 1.1]`:
     creá una lista `bajo_peso` con los pesos menores a 1.5 kg
     (recién nacidos de bajo peso). Mostrá cuántos hay.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 59. Dada `nums = [10, -3, 5, -8, 0, 12, -1, 7, -4, 9]`:
     separá en dos listas: `positivos` y `negativos` (el 0 no
     va en ninguna). Mostrá ambas.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 60. Dada `temps = [36.5, 37.0, 38.2, 36.8, 39.1, 37.2, 36.9,
     38.5, 37.1, 36.6]`:
     creá una lista `normales` con las temperaturas entre 36.5
     y 37.5 (inclusive). Mostrala.
 
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 BLOQUE 3 — Conteos, frecuencias y agrupaciones (61 a 70)
 ---------------------------------------------------------
 61. Dada `notas = [8, 7, 9, 6, 10, 5, 8, 7, 9, 6, 8, 7]`:
     contá cuántos alumnos aprobaron (nota >= 6) y cuántos
     desaprobaban (nota < 6). Mostrá ambos números.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 62. Con la misma `notas`, contá cuántos alumnos sacaron cada
     nota distinta (del 5 al 10). Usá un for y el método
     count(). Mostrá algo como "Nota 5: 1 alumno", etc.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 63. Dada `productos = ['leche', 'pan', 'gaseosa', 'arroz',
     'gaseosa', 'pan', 'leche', 'gaseosa']`:
     contá cuántas veces aparece cada producto y mostrá el
     producto más vendido (el que tiene mayor count).
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 64. Dada `edades = [12, 45, 8, 34, 67, 3, 22, 17, 55, 14,
     28, 41, 9, 60, 19]`:
     agrupá las edades en 3 franjas: 'menor' (< 18), 'adulto'
     (18 a 59), 'mayor' (>= 60). Contá cuántas hay en cada
     franja y mostrá los tres conteos.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 65. Dada `ventas = [150, 200, 80, 300, 120, 250, 90, 180,
     220, 60, 175, 210, 95, 310, 140]`:
     contá cuántos días tuvieron ventas "buenas" (>= 200),
     "regulares" (entre 100 y 199) y "malas" (< 100).
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 66. Dada `letras = ['a', 'b', 'a', 'c', 'b', 'a', 'd', 'c',
     'a', 'b']`:
     construí un "diccionario manual" usando dos listas paralelas:
     `letras_unicas` y `cantidades`. Para cada letra única,
     guardá su cantidad. Mostrá ambas listas.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 67. Dada `pesos = [1.2, 1.5, 0.9, 2.1, 1.8, 1.3, 1.6, 1.4,
     1.7, 1.1]`:
     contá cuántos recién nacidos están en cada rango:
     'muy_bajo' (< 1.0), 'bajo' (1.0 a 1.49), 'normal'
     (1.5 a 2.0), 'alto' (> 2.0).
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 68. Dada `nums = [1, 2, 2, 3, 3, 3, 4, 4, 4, 4, 5]`:
     encontrá la **moda** (el valor que más se repite). Usá
     count() dentro de un for.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 69. Dada `palabras = ['hola', 'mundo', 'hola', 'python',
     'mundo', 'hola', 'hola', 'python']`:
     mostrá las 3 palabras más frecuentes, con su cantidad.
     (Pista: ordená por count de mayor a menor.)
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 70. Dada `notas = [8, 7, 9, 6, 10, 5, 8, 7, 9, 6, 8, 7]`:
     construí una "tabla de distribución" con 5 intervalos:
     [0-2], [3-4], [5-6], [7-8], [9-10]. Contá cuántas notas
     caen en cada intervalo y mostrá la tabla.
 
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 BLOQUE 4 — Series temporales y tendencias (71 a 80)
 ---------------------------------------------------
 71. Dada `ventas_semana = [150, 200, 180, 220, 250, 300, 280]`
     (ventas de lunes a domingo):
     calculá el promedio diario y mostrá qué días estuvieron
     por encima del promedio.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 72. Con la misma `ventas_semana`, calculá la **diferencia**
     entre cada día y el anterior (ventas[1] - ventas[0],
     ventas[2] - ventas[1], ...). Guardá las diferencias en
     una lista `delta` y mostrala.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 73. Con `delta` del ejercicio anterior, contá cuántos días
     las ventas subieron (delta > 0) y cuántos bajaron (delta < 0).
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 74. Dada `temps_dia = [36.5, 36.7, 36.9, 37.1, 37.3, 37.0,
     36.8, 37.2, 37.5, 37.8, 38.0, 37.9]` (temperaturas cada
     2 horas):
     encontrá en qué índice (momento del día) se registró la
     temperatura máxima. Usá un for con enumerate.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 75. Con la misma `temps_dia`, detectá si hay **tendencia
     creciente**: contá cuántos cambios consecutivos son
     positivos (temperatura sube respecto a la medición
     anterior). Si son más de la mitad del total, imprimí
     "Tendencia creciente".
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 76. Dada `produccion = [100, 105, 110, 108, 115, 120, 118,
     125, 130, 128]` (producción mensual):
     calculá el **promedio móvil** de 3 meses: para cada
     posición i >= 2, el promedio de los 3 valores anteriores.
     Guardá los resultados en `prom_movil` y mostrala.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 77. Dada `ventas = [150, 200, 80, 300, 120, 250, 90, 180,
     220, 60]`:
     detectá **outliers** usando el método del rango
@@ -200,19 +345,31 @@ BLOQUE 4 — Series temporales y tendencias (71 a 80)
     c) IQR = Q3 - Q1.
     d) Un valor es outlier si es < Q1 - 1.5*IQR o > Q3 + 1.5*IQR.
     Mostrá los outliers.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 78. Dada `temps = [36.5, 37.0, 38.2, 36.8, 39.1, 37.2, 36.9,
     38.5, 37.1, 36.6, 40.2, 37.0, 35.8]`:
     calculá el promedio y el desvío estándar. Detectá outliers
     como valores a más de 2 desvíos del promedio. Mostrá los
     valores detectados y sus índices.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 79. Dada `edad_peso = [(1, 1.2), (2, 1.5), (3, 1.8), (4, 2.1),
     (5, 2.3), (6, 2.6), (7, 2.8), (8, 3.0), (9, 3.2),
     (10, 3.5)]` (edad en meses, peso en kg):
     separá en dos listas `edades` y `pesos` usando un for con
     desempaquetado de tuplas. Mostrá ambas.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 80. Con las listas `edades` y `pesos` del ejercicio anterior:
     calculá el **peso promedio por trimestre**:
     - Trimestre 1: meses 1 a 3
@@ -220,10 +377,14 @@ BLOQUE 4 — Series temporales y tendencias (71 a 80)
     - Trimestre 3: meses 7 a 9
     - Trimestre 4: mes 10
     Usá slicing y mostrá el promedio de cada trimestre.
-
+"""
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+"""
 
 ============================================================
   FIN DE LOS 40 EJERCICIOS DE ANÁLISIS DE DATOS
-  Cuando termines, pegá tu código y te lo corrijo.
+
 ============================================================
 """
