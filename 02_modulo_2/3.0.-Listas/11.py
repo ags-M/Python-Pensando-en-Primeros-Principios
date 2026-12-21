@@ -104,9 +104,9 @@ print("-" * 30)
 palabras = ['python', 'VSC', 'progracion', 'interpretable', 'tabla', 'string']
 #^ Ordenamos usando la longitud como criterio
 palabras_ordenadas = sorted(palabras, key=len) 
-#! Parámetro key: Por defecto, sorted() ordena alfabéticamente. 
+#! Parámetro key explicacion: Por defecto, sorted() ordena alfabéticamente. 
 #! El parámetro key nos permite cambiar ese criterio. Le dice a Python: 
-#! "Antes de comparar, aplicá esta función a cada elemento y usá ese resultado para ordenar".
+#! "Antes de comparar, aplicá esta función: conta cada elemento de la palabra y usá ese resultado para ordenar".
 print(f"Se ordena por longuitud de las palabras usando key=len: {palabras_ordenadas}")
 a = len("python")
 b = len("VSC") 
