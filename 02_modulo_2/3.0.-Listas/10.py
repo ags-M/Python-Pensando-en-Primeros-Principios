@@ -65,14 +65,21 @@ print("-" * 30)
     índice del medio con len(nums) // 2. Mostrá el elemento
     de ese índice.
 """
+nums = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 
+# 1. Mostrar cuántos elementos hay
+cantidad_elem = len(nums)
+print(f"La cantidad de elementos es: {cantidad_elem}")
 
+# 2. Calcular el índice del medio
+indice_medio = cantidad_elem // 2
+print(f"El índice del medio es: {indice_medio}")
 
-
-
-
-
-
+# 3. Mostrar el elemento que está en ese índice
+elemento_del_medio = nums[indice_medio]
+print(f"El elemento en el medio es: {elemento_del_medio}")
+#! (Nota: Como el índice empieza en 0, el índice 5 
+#! corresponde al sexto elemento de la lista, que es el número 6).
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
@@ -81,6 +88,12 @@ print("-" * 30)
     más con append() (los que quieras). Después usá len() para
     mostrar la longitud final.
 """
+lista = ['a', 'b', 'c']
+lista.append("d")
+lista.append("e")
+lista.append("f")
+cantidad_elem = len(lista)
+print(f"La cantidad de elementos es de: {cantidad_elem} y la nueva lista es: {lista}")
 
 #--------------------------------------------
 print("-" * 30)
