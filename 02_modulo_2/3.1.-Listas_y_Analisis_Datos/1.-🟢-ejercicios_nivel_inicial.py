@@ -18,6 +18,18 @@ BLOQUE 1 — Estadística descriptiva básica (41 a 50)
     calculá el promedio con un for y un acumulador, y dividí
     por len(). Mostrá el resultado con 2 decimales.
 """
+temps = [36.5, 37.0, 36.8, 37.2, 36.9, 37.1, 36.7, 37.3, 36.6, 37.0]
+
+suma = 0
+for t in temps:
+    suma += t  #! Solo acumulamos la suma dentro del bucle
+
+#* Fuera del bucle, calculamos el promedio una sola vez
+cantidad = len(temps)
+promedio = suma / cantidad
+
+print(f"El promedio de las temperaturas es de: {promedio:.2f} °C")
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
@@ -26,13 +38,38 @@ print("-" * 30)
     y la máxima usando un for (sin usar min() ni max()).
     Mostrá ambos valores.
 """
+temps = [36.5, 37.0, 36.8, 37.2, 36.9, 37.1, 36.7, 37.3, 36.6, 37.0]
+
+#! Paso 1: inicializar mínimo y máximo con el PRIMER elemento
+minimo = temps[0]
+maximo = temps[0]
+
+#! Paso 2: recorrer la lista comparando
+for t in temps:
+    if t < minimo:
+        minimo = t
+    if t > maximo:
+        maximo = t
+
+print(f"Temperatura mínima: {minimo}")
+print(f"Temperatura máxima: {maximo}")
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
+ 
 """
 43. Calculá el **rango** de la lista `temps` (máximo - mínimo).
     Usá min() y max() esta vez. Mostrá el resultado.
 """
+#? Este mismo ejercicio pero utilizando max y min
+
+# Con lista
+temps = [36.5, 37.0, 36.8, 37.2, 36.9, 37.1, 36.7, 37.3, 36.6, 37.0]
+
+print(f"El regisro temperatura Mínimo es: {min(temps)}") 
+print(f"El regisro temperatura Maximo es: {max(temps)}")
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
@@ -42,6 +79,31 @@ print("-" * 30)
     calculá el promedio y mostrá cuántos bebés pesan más que
     el promedio y cuántos pesan menos.
 """
+
+pesos = [1.2, 1.5, 0.9, 2.1, 1.8, 1.3, 1.6, 1.4, 1.7, 1.1]
+p_min_promedio = []
+p_max_promedio = []
+
+# 1. Calcular el promedio UNA SOLA VEZ
+promedio = round(sum(pesos) / len(pesos), 2)
+
+# 2. Recorrer y clasificar
+for p in pesos:
+    if p < promedio:
+        p_min_promedio.append(p)  # ← Agregar solo el elemento actual
+    elif p > promedio: 
+        p_max_promedio.append(p)  # ← Agregar solo el elemento actual
+
+print(f"Promedio: {promedio} kg")
+print(f"Siendo el promedio = {promedio} kg, los pesos menores que el promedio son: {p_min_promedio}")
+print(f"Siendo el promedio = {promedio} kg, los pesos mayores que el promedio son: {p_max_promedio}")
+
+#! ahora quiero averiguar teniendo en cuenta el promedio de los menores al promedio, que diferencia de peso hay, veamos:
+
+promedio_min_promedio = round(sum(p_min_promedio)/ len(p_min_promedio), 2)
+diferencia_min = promedio - promedio_min_promedio
+print(f"La diferencia de los pesos menores al promedio es de: {diferencia_min}")
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
@@ -50,6 +112,35 @@ print("-" * 30)
     sorted(), y si tiene cantidad par de elementos, la mediana
     es el promedio de los dos del medio. Mostrá el resultado.
 """
+numeros = [12, 5, 8, 15, 20, 3, 7, 10, 18, 9]
+
+# 1. Ordenar la lista
+numeros_ordenados = sorted(numeros)
+print(f"La lista de numeros ordenados es: {numeros_ordenados}")
+
+# 2. Cantidad de elementos
+n = len(numeros_ordenados)  # 10
+
+#! 3. Índices de los dos valores centrales, para calcular a posteriori la mediana
+indice_izq = n // 2 - 1     # 4
+indice_der = n // 2         # 5
+
+#* 4. Promedio de los dos centrales
+mediana = (numeros_ordenados[indice_izq] + numeros_ordenados[indice_der]) / 2
+
+print(f"Valores centrales: {numeros_ordenados[indice_izq]} y {numeros_ordenados[indice_der]}")
+print(f"La mediana es: {mediana}")
+#--------------------------------------------
+print("-" * 30)
+#--------------------------------------------
+#! una manera de hacerlo mas simple es usar la libreria
+
+import statistics
+
+numeros = [12, 5, 8, 15, 20, 3, 7, 10, 18, 9]
+mediana = statistics.median(numeros)
+print(f"La mediana es: {mediana}")
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
@@ -58,6 +149,13 @@ print("-" * 30)
     calculá el promedio, la nota más alta y la más baja.
     Mostrá los tres valores.
 """
+notas = [8, 7, 9, 6, 10, 5, 8, 7, 9, 6, 8, 7]
+nota_alta = max(notas)
+nota_baja = min(notas)
+promedio = (nota_alta + nota_baja)/2
+print(f"La nota mas alta es: {nota_alta}, la minima es: {nota_baja}")
+print(f"Siendo el promedio de la nota max y min de: {promedio:.2f}")
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
