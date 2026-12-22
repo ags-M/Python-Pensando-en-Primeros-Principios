@@ -163,7 +163,41 @@ print("-" * 30)
 47. Calculá la **varianza** de `notas`: para cada nota, restale
     el promedio y elevá al cuadrado; sumá todos esos valores y
     dividí por la cantidad de notas. Mostrá el resultado.
+    
+#! TEORICO:
+La varianza es una medida estadística que cuantifica cuánto se dispersan o alejan 
+los valores de un conjunto de datos respecto a su promedio (media).
+
+Se calcula PRIMERO el promedio, SEGUNDO al promedio se le resta cada una de las notas
+TERCERO, cada valor de la resta se lo eleva al cuadrado y todos los valores se los suma
+CUARTO a la suma se la divide por la cantidad de elementos (notas de la lista), esa es la
+#! varianza
+
+Interpretación directa:
+Varianza baja: los datos están muy agrupados y cerca del promedio.
+Varianza alta: los datos están muy dispersos y alejados del promedio.
+Varianza cero: todos los datos del conjunto son exactamente iguales.
 """
+
+notas = [8, 7, 9, 6, 10, 5, 8, 7, 9, 6, 8, 7]
+#* primero calculo el promedio
+prom_nota = []
+promedio = sum(notas) / len(notas)
+#* despues resto al promedio cada nota y lo agrego a la lista vacia prom_nota
+for n in notas:
+   resta = promedio - n
+   prom_nota.append(resta)
+#* cuando tengo la lista nueva, genero una lista vacia cuadrados para agregar los cuadrados de los elementos de prom_notas
+cuadrados = []
+for no in prom_nota:
+    cuadrado = no ** 2
+    cuadrados.append(cuadrado)
+#* por ultimo calculo la varianza
+varianza = sum(cuadrados) / len(cuadrados)
+
+print(f"La varianza es: {varianza:.2f}")
+
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
