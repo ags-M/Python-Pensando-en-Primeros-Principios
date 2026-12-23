@@ -180,22 +180,25 @@ Varianza cero: todos los datos del conjunto son exactamente iguales.
 """
 
 notas = [8, 7, 9, 6, 10, 5, 8, 7, 9, 6, 8, 7]
-#* primero calculo el promedio
-prom_nota = []
+
+#! Paso 1: promedio
 promedio = sum(notas) / len(notas)
-#* despues resto al promedio cada nota y lo agrego a la lista vacia prom_nota
+
+#! Paso 2: diferencias (dato - promedio)
+diferencias = []
 for n in notas:
-   resta = promedio - n
-   prom_nota.append(resta)
-#* cuando tengo la lista nueva, genero una lista vacia cuadrados para agregar los cuadrados de los elementos de prom_notas
+    diferencias.append(n - promedio)
+
+#! Paso 3: elevar al cuadrado
 cuadrados = []
-for no in prom_nota:
-    cuadrado = no ** 2
-    cuadrados.append(cuadrado)
-#* por ultimo calculo la varianza
+for d in diferencias:
+    cuadrados.append(d ** 2)
+
+# Paso 4: varianza
 varianza = sum(cuadrados) / len(cuadrados)
 
-print(f"La varianza es: {varianza:.2f}")
+print(f"Promedio: {promedio:.2f}")
+print(f"Varianza: {varianza:.2f}")
 
 
 #--------------------------------------------
@@ -206,6 +209,21 @@ print("-" * 30)
     cuadrada de la varianza. Usá `math.sqrt()` (necesitás hacer
     `import math` arriba). Mostrá el resultado con 2 decimales.
 """
+import math
+
+notas = [8, 7, 9, 6, 10, 5, 8, 7, 9, 6, 8, 7]
+varianza = 1.92
+s_D = round(math.sqrt(varianza), 2) #* redondeo a dos decimales 
+print(f"La desviacion estandart 🛠️  es: {s_D}")
+#________________________________________________________
+
+import math
+
+notas = [8, 7, 9, 6, 10, 5, 8, 7, 9, 6, 8, 7]
+varianza = 1.92
+s_D = math.sqrt(varianza)
+print(f"La desviacion estandart 🛠️  es: {s_D:.2f}") #* con dos decimales
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
