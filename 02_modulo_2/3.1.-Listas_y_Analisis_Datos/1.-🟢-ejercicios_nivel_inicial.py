@@ -347,11 +347,61 @@ print("-" * 30)
     valor x, calculá (x - min) / (max - min). Guardá los
     resultados en una nueva lista `edades_norm` y mostrala.
 """
+"""
+📊 Ejercicio 50 — Normalización explicada paso a paso
+¿Qué significa "normalizar"?
+Normalizar = transformar un conjunto de números para que todos queden entre 0 y 1, 
+sin perder la proporción entre ellos.
+Ejemplo visual simple
+Imaginá estas edades: (20, 40, 60, 80)
+La mínima es 20
+La máxima es 80
+El rango es 80 - 20 = 60
+Quiero convertir esas edades a valores entre 0 y 1:
+#!FORMULA
+valor_normalizado = (x - mínimo) / (máximo - mínimo)
+
+Edad original  →  Cálculo                    →  Normalizada
+20             →  (20 - 20) / 60 = 0/60      →  0.00   (la más baja → 0)
+40             →  (40 - 20) / 60 = 20/60     →  0.33
+60             →  (60 - 20) / 60 = 40/60     →  0.67
+80             →  (80 - 20) / 60 = 60/60     →  1.00   (la más alta → 1)
+
+¿Para qué sirve normalizar en la vida real?
+💡 Se usa muchísimo en análisis de datos y machine learning. Por ejemplo:
+Si tenés pesos en kg (50 a 120) y alturas en cm (150 a 190), no podés 
+compararlos directamente porque están en escalas distintas. 
+Normalizás ambos a [0, 1] y ahí sí podés compararlos.
+En redes neuronales, todas las entradas se normalizan para que el modelo aprenda mejor.
+Se estudiara mas adelante
+"""
+#! lista original
+edades = [25, 30, 28, 35, 42, 27, 31, 29, 33, 38]
+#! calculo del minimo y el maximo de la lista
+e_min = min(edades)
+e_max = max(edades)
+#! calculo del rango
+rango = e_max - e_min 
+#! normalizar cada edad con un bucle for
+edades_norm = []
+for x in edades:
+    valor_normalizado = round((x - e_min) / rango ,2)
+    edades_norm.append(valor_normalizado)
+print(f"La lista original es: {edades}")
+print(f"La lista con lo valores normalizados es: {edades_norm}")
+
+"""
+#* Porque no conviene ordenar la lista? por el tema de los indices, llevan asi valores estrictos:
+indices:         0    1    2    3    4    5    6    7    8    9
+Edad original:  [25,  30,  28,  35,  42,  27,  31,  29,  33,  38]
+Edad normalizada:[0.0, 0.29,0.17,0.58,1.0, 0.12,0.35,0.23,0.47,0.76]
+                  ↑                              ↑
+                  índice 0 → edad 25 → norm 0.0   índice 4 → edad 42 → norm 1.0
+"""
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
 """
-
 BLOQUE 2 — Filtrado y selección de datos (51 a 60)
 --------------------------------------------------
 51. Dada `ventas = [150, 200, 80, 300, 120, 250, 90, 180,
@@ -359,6 +409,21 @@ BLOQUE 2 — Filtrado y selección de datos (51 a 60)
     creá una lista `altas` con las ventas mayores a 150.
     Mostrala.
 """
+ventas = [150, 200, 80, 300, 120, 250, 90, 180, 220, 60]
+altas = []
+for v in ventas:
+    if v > 150:
+        altas.append(v)
+print(f"Las ventas mayores a $ 150 son: {altas}")
+
+#!__________________________________________________
+
+#* 🚀 list comprehensions: es una manera de resolver el código de un modo comprimido y simple
+
+ventas = [150, 200, 80, 300, 120, 250, 90, 180, 220, 60]
+altas = [v for v in ventas if v > 150]
+print(f"Las ventas mayores a $ 150 son: {altas}")
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
@@ -366,6 +431,10 @@ print("-" * 30)
 52. Con la misma `ventas`, creá una lista `bajas` con las
     ventas menores o iguales a 100. Mostrala.
 """
+ventas = [150, 200, 80, 300, 120, 250, 90, 180, 220, 60]
+bajas = [v for v in ventas if v < 100]
+print(f"Las ventas menores a $ 100 son: {bajas}")
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
