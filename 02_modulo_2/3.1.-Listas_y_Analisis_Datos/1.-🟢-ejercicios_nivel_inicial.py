@@ -233,6 +233,90 @@ print("-" * 30)
     del rango [promedio - desvío, promedio + desvío].
     (Pista: usá math.sqrt para el desvío.)
 """
+edades = [25, 30, 28, 35, 42, 27, 31, 29, 33, 38]
+#! Paso 1: promedio
+promedio = sum(edades) / len(edades)
+
+#! Paso 2: diferencias (dato - promedio)
+diferencias = []
+for e in edades:
+    diferencias.append(e - promedio)
+
+#! Paso 3: elevar al cuadrado
+cuadrados = []
+for d in diferencias:
+    cuadrados.append(d ** 2)
+
+#! Paso 4: cálculo de la varianza
+varianza = sum(cuadrados) / len(cuadrados)
+
+#! Paso 5: cálculo del desvio estandar
+S_d = math.sqrt(varianza)
+
+print(f"Promedio: {promedio:.2f}") 
+print(f"Varianza: {varianza:.2f}")
+print(f"Desvio Estandart: {S_d:.2f}")
+
+rango_inf = promedio - S_d
+rango_sup = promedio + S_d
+print(f"El rango inferior es: {rango_inf:.2f}")
+print(f"El rango superior es {rango_sup:.2f}")
+
+"""
+DATOS:  [25, 30, 28, 35, 42, 27, 31, 29, 33, 38]
+
+PROMEDIO = 32
+DESVÍO   = 5
+
+RANGO = [32 - 5 , 32 + 5] = [27 , 37]
+
+LÍNEA NUMÉRICA:
+
+  20   25   27   30   32   35   37   40   42
+  |----|----|----|----|----|----|----|----|----|
+            [===================]
+            ↑ RANGO: de 27 a 37 ↑ estan adentro de este rango:
+            
+"""
+"""
+DATOS:  [25, 30, 28, 35, 42, 27, 31, 29, 33, 38]
++--------+--------------------------------+-------------------------+
+|  Edad  | ¿Está entre 26.80 y 36.80?     | Resultado               |
++--------+--------------------------------+-------------------------+
+|   25   | NO (menor que 26.80)           | FUERA                   |
+|   30   | SÍ                             | DENTRO                  |
+|   28   | SÍ                             | DENTRO                  |
+|   35   | SÍ                             | DENTRO                  |
+|   42   | NO (mayor que 36.80)           | FUERA                   |
+|   27   | SÍ                             | DENTRO                  |
+|   31   | SÍ                             | DENTRO                  |
+|   29   | SÍ                             | DENTRO                  |
+|   33   | SÍ                             | DENTRO                  |
+|   38   | NO (mayor que 36.80)           | FUERA                   |
++--------+--------------------------------+-------------------------+
+| TOTAL: 7 adentro, 3 afuera.                                         |
++---------------------------------------------------------------------+
+"""  
+#! Paso 6: Contar cuántas edades están DENTRO del rango [26.80, 36.80]
+contador = 0
+edades_en_rango = []
+
+for e in edades:
+    if e >= rango_inf and e <= rango_sup:
+        contador += 1
+        edades_en_rango.append(e)
+
+print(f"\nEdades dentro del rango [{rango_inf:.2f}, {rango_sup:.2f}]:")
+print(edades_en_rango)
+print(f"Cantidad: {contador} de {len(edades)}")
+
+
+
+
+
+
+
+                   
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
