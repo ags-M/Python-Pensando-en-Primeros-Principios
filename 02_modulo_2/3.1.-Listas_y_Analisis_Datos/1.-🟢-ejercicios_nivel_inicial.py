@@ -253,14 +253,16 @@ varianza = sum(cuadrados) / len(cuadrados)
 #! Paso 5: cálculo del desvio estandar
 S_d = math.sqrt(varianza)
 
-print(f"Promedio: {promedio:.2f}") 
-print(f"Varianza: {varianza:.2f}")
-print(f"Desvio Estandart: {S_d:.2f}")
-
+#! Paso 6: cálculo de rango inf y sup
 rango_inf = promedio - S_d
 rango_sup = promedio + S_d
-print(f"El rango inferior es: {rango_inf:.2f}")
-print(f"El rango superior es {rango_sup:.2f}")
+
+#! Paso 7: Transformar los numeros float en numeros enteros
+import math
+rango_inf = 26.80
+rango_inf = math.ceil(rango_inf) #* salida 27
+rango_sup = 36.80
+rango_sup = math.ceil(rango_sup) #* salida 37
 
 """
 DATOS:  [25, 30, 28, 35, 42, 27, 31, 29, 33, 38]
@@ -275,7 +277,7 @@ LÍNEA NUMÉRICA:
   20   25   27   30   32   35   37   40   42
   |----|----|----|----|----|----|----|----|----|
             [===================]
-            ↑ RANGO: de 27 a 37 ↑ estan adentro de este rango:
+            ↑ RANGO: de 27 a 37 ↑ hay numeros adentro de este rango:
             
 """
 """
@@ -297,7 +299,7 @@ DATOS:  [25, 30, 28, 35, 42, 27, 31, 29, 33, 38]
 | TOTAL: 7 adentro, 3 afuera.                                         |
 +---------------------------------------------------------------------+
 """  
-#! Paso 6: Contar cuántas edades están DENTRO del rango [26.80, 36.80]
+#! Paso 8: Contar cuántas edades están DENTRO del rango [26.80, 36.80]
 contador = 0
 edades_en_rango = []
 
@@ -305,18 +307,38 @@ for e in edades:
     if e >= rango_inf and e <= rango_sup:
         contador += 1
         edades_en_rango.append(e)
+#*___________________________________________________________________________
 
-print(f"\nEdades dentro del rango [{rango_inf:.2f}, {rango_sup:.2f}]:")
-print(edades_en_rango)
-print(f"Cantidad: {contador} de {len(edades)}")
+print(f"El rango inferior es: {rango_inf}")
+print(f"El rango superior es {rango_sup}")
 
+print(f"Las edades_en_rango son: {edades_en_rango}")
+print(f"La cantidad de numeros en ese rango es de: {contador} de {len(edades)}") #! salida 7 de 10 
 
+"""
+A nivel estadístico, este resultado (7 adentro, 3 afuera) 
+te está dando información crucial sobre cómo se comportan los datos de tu grupo.
 
+ La "Regla del 68%" (Tu resultado la confirma)
+ 
+En estadística, existe la Regla Empírica para distribuciones normales (en forma de campana):
+Aproximadamente el 68% de los datos siempre cae dentro del rango de ±1 desvío estándar.
+Aproximadamente el 95% cae dentro de ±2 desvíos estándar.
+Tu resultado:
+Tenes 7 de 10 edades adentro. Eso es el 70%.
+Conclusión estadística: El 70% está extremadamente cerca del 68% teórico. 
+Esto le dice al estadístico (o al analista de datos) que tu grupo de edades 
+tiene una distribución muy "normal" y equilibrada. 
+No hay un caos de datos ni una distorsión extrema.
 
+💡 En una sola frase:
+Que tengas 7 adentro y 3 afuera significa que tu grupo es mayoritariamente homogéneo 
+(se comporta de manera predecible alrededor del promedio), 
+pero tiene 3 casos excepcionales que se alejan de la norma 
+y que, en un análisis real, serían los primeros en revisar.
 
-
-
-                   
+"""
+                
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
