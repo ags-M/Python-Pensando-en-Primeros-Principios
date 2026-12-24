@@ -299,7 +299,7 @@ DATOS:  [25, 30, 28, 35, 42, 27, 31, 29, 33, 38]
 | TOTAL: 7 adentro, 3 afuera.                                         |
 +---------------------------------------------------------------------+
 """  
-#! Paso 8: Contar cuántas edades están DENTRO del rango [26.80, 36.80]
+#! Paso 8: Contar cuántas edades están DENTRO del rango [27 y 37]
 contador = 0
 edades_en_rango = []
 
