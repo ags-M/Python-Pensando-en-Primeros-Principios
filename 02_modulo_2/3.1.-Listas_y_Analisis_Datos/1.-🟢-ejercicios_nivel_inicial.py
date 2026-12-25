@@ -406,7 +406,7 @@ BLOQUE 2 — Filtrado y selección de datos (51 a 60)
 --------------------------------------------------
 51. Dada `ventas = [150, 200, 80, 300, 120, 250, 90, 180,
     220, 60]` (ventas diarias en pesos):
-    creá una lista `altas` con las ventas mayores a 150.
+    creá una lista `altas` con las ventas #! mayores a 150.
     Mostrala.
 """
 ventas = [150, 200, 80, 300, 120, 250, 90, 180, 220, 60]
@@ -429,11 +429,12 @@ print("-" * 30)
 #-------------------------------------------- 
 """
 52. Con la misma `ventas`, creá una lista `bajas` con las
-    ventas menores o iguales a 100. Mostrala.
+    ventas #!menores o iguales a 100.
+    Mostrala.
 """
 ventas = [150, 200, 80, 300, 120, 250, 90, 180, 220, 60]
-bajas = [v for v in ventas if v < 100]
-print(f"Las ventas menores a $ 100 son: {bajas}")
+bajas = [v for v in ventas if v <= 100]
+print(f"Las ventas menores o iguales a $ 100 son: {bajas}")
 
 #--------------------------------------------
 print("-" * 30)
@@ -444,6 +445,12 @@ print("-" * 30)
     creá una lista `fiebre` con las temperaturas mayores o
     iguales a 38.0. Mostrá cuántos casos de fiebre hay.
 """
+temps = [36.5, 37.0, 38.2, 36.8, 39.1, 37.2, 36.9, 38.5, 37.1, 36.6]
+
+fiebre = [t for t in temps if t >= 38]
+contador= len(fiebre)
+print(f"La cantidad de pac con fiebre es: {contador} y lista con fiebre es igual a: {fiebre}")
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
@@ -452,6 +459,11 @@ print("-" * 30)
     separá en dos listas: `menores` (edad < 18) y `adultos`
     (edad >= 18). Mostrá ambas.
 """
+edades = [12, 45, 8, 34, 67, 3, 22, 17, 55, 14]
+menores = [m for m in edades if m < 18]
+adultos = [a for a in edades if a >= 18]
+print(f"La lista de menores es: {menores} y la lista de adultos es: {adultos}")
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
@@ -461,6 +473,42 @@ print("-" * 30)
     creá una lista `unicos` que contenga cada producto una
     sola vez, en el orden en que aparecen por primera vez.
     (Pista: usá `if producto not in unicos`.)
+"""
+productos = ['leche', 'pan', 'gaseosa', 'arroz', 'gaseosa', 'pan', 'leche', 'gaseosa']
+unicos = []
+for producto in productos:
+    if producto not in unicos: #! not in PREGUNTA "NO ESTA? el elemento de la lista vacía --> True y lo agrega" 
+            #! ITERA CON EL FOR y vemos que el producto, SÍ ESTA --> al responder no esta? dice Falso y no lo agrega 
+        unicos.append(producto)
+print(f"La lista de productos unicos es: {unicos}")
+
+"""
+TRACEO:
+
+Iter  producto    unicos ANTES                       not in?   Acción
+----  ----------  ---------------------------------  --------  ----------------
+ 1    leche       []                                 True      → agrega leche
+ 2    pan         [leche]                            True      → agrega pan
+ 3    gaseosa     [leche, pan]                       True      → agrega gaseosa
+ 4    arroz       [leche, pan, gaseosa]              True      → agrega arroz
+ 5    gaseosa     [leche, pan, gaseosa, arroz]       False     ✗ ya existe
+ 6    pan         [leche, pan, gaseosa, arroz]       False     ✗ ya existe
+ 7    leche       [leche, pan, gaseosa, arroz]       False     ✗ ya existe
+ 8    gaseosa     [leche, pan, gaseosa, arroz]       False     ✗ ya existe
+
+Resultado: ['leche', 'pan', 'gaseosa', 'arroz']
+
+🎯 Regla clave para recordar
+
+┌──────────────────────────────────────────────────────────────┐
+│  if producto not in unicos:                                  │
+│     ↑                                                        │
+│     ¿NO está ya en la lista?                                 │
+│                                                              │
+│     → True  : lo agrego (es la PRIMERA vez que aparece)      │
+│     → False : lo ignoro (ya lo agregué antes)                │
+└──────────────────────────────────────────────────────────────┘
+✅ Se conserva el ORDEN de la PRIMERA aparición de cada elemento.
 """
 #--------------------------------------------
 print("-" * 30)
@@ -473,12 +521,33 @@ print("-" * 30)
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
+
 """
 57. Dada `palabras = ['hola', 'mundo', 'python', 'es',
     'genial', 'listas', 'ok']`:
     creá una lista `largas` con las palabras de 5 o más
     letras. Mostrala.
 """
+palabras = ['hola', 'mundo', 'python', 'es', 'genial', 'listas', 'ok']
+
+largas = []                          # lista vacía donde vamos a acumular
+
+for palabra in palabras:             # recorremos cada palabra
+    if len(palabra) >= 5:            # si tiene 5 o más letras
+        largas.append(palabra)       # la agregamos a la lista nuevas
+
+print(f"La lista de palabras con 5 letras es: {largas}")
+
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+
+#! version comprimida
+
+largas = [ palabra for palabra in palabras if len(palabra) >= 5]
+print(f"La lista de palabras con 5 letras es: {largas}")
+
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
@@ -488,6 +557,24 @@ print("-" * 30)
     creá una lista `bajo_peso` con los pesos menores a 1.5 kg
     (recién nacidos de bajo peso). Mostrá cuántos hay.
 """
+pesos = [1.2, 1.5, 0.9, 2.1, 1.8, 1.3, 1.6, 1.4, 1.7, 1.1]
+
+contador = 0
+bajo_peso = []
+for p in pesos:
+    if p < 1.5:
+        bajo_peso.append(p)
+        contador += 1
+print(f"La cantidad de recien nacidos de bajo peso es de: {contador} y tienen el peso de: {bajo_peso}")
+
+#! version comprimida
+
+pesos = [1.2, 1.5, 0.9, 2.1, 1.8, 1.3, 1.6, 1.4, 1.7, 1.1]
+bajo_peso = [p for p in pesos if p < 1.5]
+cantidad = len(bajo_peso)
+print(f"La cantidad de recien nacidos de bajo peso es de: {cantidad} y tienen el peso de: {bajo_peso}")
+
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
@@ -496,6 +583,14 @@ print("-" * 30)
     separá en dos listas: `positivos` y `negativos` (el 0 no
     va en ninguna). Mostrá ambas.
 """
+nums = [10, -3, 5, -8, 0, 12, -1, 7, -4, 9]
+
+positivos = [p for p in nums if p > 0]
+negativos = [p for p in nums if p < 0]
+
+print(f"los positivos son {positivos} y los negativos son: {negativos}")
+
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
@@ -506,6 +601,18 @@ print("-" * 30)
     y 37.5 (inclusive). Mostrala.
 
 """
+temps = [36.5, 37.0, 38.2, 36.8, 39.1, 37.2, 36.9, 38.5, 37.1, 36.6]
+
+# Opción 1: con and
+normales = [t for t in temps if t >= 36.5 and t <= 37.5]
+print(f"La lista de temperaturas normales es: {normales}")
+
+# Opción 2: más pythonic (comparación encadenada)
+normales = [t for t in temps if 36.5 <= t <= 37.5]
+
+print(f"La lista de temperaturas normales es: {normales}")
+
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
@@ -516,6 +623,13 @@ BLOQUE 3 — Conteos, frecuencias y agrupaciones (61 a 70)
     contá cuántos alumnos aprobaron (nota >= 6) y cuántos
     desaprobaban (nota < 6). Mostrá ambos números.
 """
+notas = [8, 7, 9, 6, 10, 5, 8, 7, 9, 6, 8, 7]
+
+
+
+
+
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
