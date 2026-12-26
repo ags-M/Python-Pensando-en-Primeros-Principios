@@ -603,15 +603,14 @@ print("-" * 30)
 """
 temps = [36.5, 37.0, 38.2, 36.8, 39.1, 37.2, 36.9, 38.5, 37.1, 36.6]
 
-# Opción 1: con and
+#* Opción 1: con and
 normales = [t for t in temps if t >= 36.5 and t <= 37.5]
 print(f"La lista de temperaturas normales es: {normales}")
 
-# Opción 2: más pythonic (comparación encadenada)
+#* Opción 2: más pythonic (comparación encadenada)
 normales = [t for t in temps if 36.5 <= t <= 37.5]
 
 print(f"La lista de temperaturas normales es: {normales}")
-
 
 #--------------------------------------------
 print("-" * 30)
@@ -624,10 +623,23 @@ BLOQUE 3 — Conteos, frecuencias y agrupaciones (61 a 70)
     desaprobaban (nota < 6). Mostrá ambos números.
 """
 notas = [8, 7, 9, 6, 10, 5, 8, 7, 9, 6, 8, 7]
+aprobados = 0
+desaprobados = 0
 
+for n in notas:
+    if n >= 6:
+        aprobados += 1
+    else:
+        desaprobados += 1
 
+print(f"Los Aprobados son: {aprobados} y los Desaprobados son: {desaprobados}")
 
+#! List comprehensions con len()
 
+notas = [8, 7, 9, 6, 10, 5, 8, 7, 9, 6, 8, 7]
+aprobados = len([n for n in notas if n >= 6])
+desaprobados = len([n for n in notas if n < 6])
+print(f"La cantidad de aprobados son: {aprobados} y los desaprobados son: {desaprobados}")
 
 
 #--------------------------------------------
@@ -638,14 +650,59 @@ print("-" * 30)
     nota distinta (del 5 al 10). Usá un for y el método
     count(). Mostrá algo como "Nota 5: 1 alumno", etc.
 """
+"""
+62. Con la misma `notas`, contá cuántos alumnos sacaron cada
+    nota distinta (del 5 al 10). Usá un for y el método
+    count(). Mostrá algo como "Nota 5: 1 alumno", etc.
+"""
+notas = [8, 7, 9, 6, 10, 5, 8, 7, 9, 6, 8, 7]
+
+# Recorremos las notas del 5 al 10
+for nota in range(5, 11):
+    cantidad = notas.count(nota)
+    print(f"Nota {nota}: {cantidad} alumno{'s' if cantidad != 1 else ''}")
+"""
+Explicación:
+
+range(5, 11) genera los números 5, 6, 7, 8, 9, 10
+notas.count(nota) cuenta cuántas veces aparece esa nota en la lista
+El f-string muestra el resultado formateado
+'s' if cantidad != 1 else '' agrega la "s" de plural solo cuando hay más de 1 alumno
+"""
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
+for nota in range(5, 11):
+    print(f"Nota {nota}: {notas.count(nota)}")
+
+#--------------------------------------------
+print("-" * 30)
+#-------------------------------------------- 
+
 """
 63. Dada `productos = ['leche', 'pan', 'gaseosa', 'arroz',
     'gaseosa', 'pan', 'leche', 'gaseosa']`:
     contá cuántas veces aparece cada producto y mostrá el
     producto más vendido (el que tiene mayor count).
+"""
+productos = ['leche', 'pan', 'gaseosa', 'arroz', 'gaseosa', 'pan', 'leche', 'gaseosa']
+#! Contar cada uno
+print(f"leche: {productos.count('leche')}")
+print(f"pan: {productos.count('pan')}")
+print(f"gaseosa: {productos.count('gaseosa')}")
+print(f"arroz: {productos.count('arroz')}")
+
+#! Se puede resolver con 2 líneas, una manera mas simple:
+mas_vendido = max(productos, key=productos.count)
+print(f"El más vendido es: {mas_vendido} ({productos.count(mas_vendido)} veces)")
+"""
+Parte                                          Significado
+max(productos)              "Buscá el elemento más grande de la lista"
+key=productos.count         "Pero no mires el nombre, mirá cuántas veces aparece cada uno"
+
+✅ Resumen en una línea
+key es una función que transforma cada elemento antes de compararlo. 
+El elemento que produzca el valor más grande max (o más pequeño en min()) gana.
 """
 #--------------------------------------------
 print("-" * 30)
@@ -657,6 +714,12 @@ print("-" * 30)
     (18 a 59), 'mayor' (>= 60). Contá cuántas hay en cada
     franja y mostrá los tres conteos.
 """
+edades = [12, 45, 8, 34, 67, 3, 22, 17, 55, 14, 28, 41, 9, 60, 19]
+
+
+
+
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
