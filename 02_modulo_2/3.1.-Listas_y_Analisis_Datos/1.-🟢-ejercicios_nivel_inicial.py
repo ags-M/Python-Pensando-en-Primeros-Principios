@@ -741,6 +741,57 @@ print(f"La ventas buenas son: {buenas}, las regulares son: {regulares} y las mal
 print("-" * 30)
 #-------------------------------------------- 
 """
+
+DICCIONARIOS EN PYTHON — RESUMEN TEÓRICO
+=========================================
+
+1. DEFINICIÓN
+   - Colección de pares CLAVE : VALOR.
+   - Las claves son ÚNICAS e INMUTABLES (strings, números, tuplas).
+   - Los valores pueden ser cualquier cosa (y repetirse).
+   - NO están ordenados por posición, se accede por CLAVE.
+
+2. SINTAXIS
+   diccionario = {clave1: valor1, clave2: valor2, ...}
+
+   Ejemplo:
+   edades = {"Ana": 30, "Luis": 25, "Sofía": 28}
+
+3. ACCESO
+   edades["Ana"]        -> 30
+   edades.get("Pedro")  -> None (no da error si no existe)
+   edades.get("Pedro", 0) -> 0 (valor por defecto)
+
+4. AGREGAR / MODIFICAR
+   edades["Carlos"] = 40      # agrega nuevo par
+   edades["Ana"] = 31         # modifica valor existente
+
+5. ELIMINAR
+   del edades["Luis"]         # borra el par completo
+   edades.pop("Sofía")        # borra y devuelve el valor
+
+6. MÉTODOS ÚTILES
+   dic.keys()      -> todas las claves
+   dic.values()    -> todos los valores
+   dic.items()     -> pares (clave, valor) como tuplas
+   "Ana" in dic    -> True si la clave existe
+
+7. RECORRIDO
+   for clave in dic:
+       print(clave, dic[clave])
+
+   for clave, valor in dic.items():
+       print(clave, valor)
+
+8. DICCIONARIO VACÍO
+   dic = {}
+
+9. ¿PARA QUÉ SIRVEN?
+   - Contar frecuencias (ej: cuántas veces aparece cada letra)
+   - Asociar datos (ej: nombre -> edad, producto -> precio)
+   - Buscar información rápido por clave (mucho más rápido que una lista)
+"""
+"""
 66. Dada `letras = ['a', 'b', 'a', 'c', 'b', 'a', 'd', 'c',
     'a', 'b']`:
     construí un "diccionario manual" usando dos listas paralelas:
