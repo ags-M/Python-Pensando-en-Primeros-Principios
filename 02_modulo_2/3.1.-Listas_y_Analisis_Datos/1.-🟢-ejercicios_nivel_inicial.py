@@ -694,7 +694,7 @@ print(f"arroz: {productos.count('arroz')}")
 
 #! Se puede resolver con 2 líneas, una manera mas simple:
 mas_vendido = max(productos, key=productos.count)
-print(f"El más vendido es: {mas_vendido} ({productos.count(mas_vendido)} veces)")
+print(f"El más vendido es: {mas_vendido} {productos.count(mas_vendido)} veces ")
 """
 Parte                                          Significado
 max(productos)              "Buscá el elemento más grande de la lista"
@@ -715,10 +715,11 @@ print("-" * 30)
     franja y mostrá los tres conteos.
 """
 edades = [12, 45, 8, 34, 67, 3, 22, 17, 55, 14, 28, 41, 9, 60, 19]
+e_menores = len([e_m for e_m in edades if e_m < 18 ])
+e_adultos = len([e_a for e_a in edades if e_a >= 18 and e_a <= 59 ]) #! Para rangos tipo "entre 18 y 59", 
+e_mayores = len([e_m for e_m in edades if e_m >= 60])                #! siempre se usa and 
 
-
-
-
+print(f"Franja de menores recuento: {e_menores}, de adultos: {e_adultos} y de mayores: {e_mayores}")
 
 #--------------------------------------------
 print("-" * 30)
@@ -729,6 +730,13 @@ print("-" * 30)
     contá cuántos días tuvieron ventas "buenas" (>= 200),
     "regulares" (entre 100 y 199) y "malas" (< 100).
 """
+ventas = [150, 200, 80, 300, 120, 250, 90, 180, 220, 60, 175, 210, 95, 310, 140]
+
+buenas = len([b for b in ventas if b >= 200])
+regulares = len([r for r in ventas if 100 <= r <= 199]) 
+malas = len([m for m in ventas if m < 100])
+print(f"La ventas buenas son: {buenas}, las regulares son: {regulares} y las malas: {malas}")
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
@@ -739,6 +747,14 @@ print("-" * 30)
     `letras_unicas` y `cantidades`. Para cada letra única,
     guardá su cantidad. Mostrá ambas listas.
 """
+letras = ['a', 'b', 'a', 'c', 'b', 'a', 'd', 'c','a', 'b']
+
+
+
+
+
+
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
