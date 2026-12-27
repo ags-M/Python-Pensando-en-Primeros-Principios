@@ -741,71 +741,67 @@ print(f"La ventas buenas son: {buenas}, las regulares son: {regulares} y las mal
 print("-" * 30)
 #-------------------------------------------- 
 """
-
-DICCIONARIOS EN PYTHON — RESUMEN TEÓRICO
-=========================================
-
-1. DEFINICIÓN
-   - Colección de pares CLAVE : VALOR.
-   - Las claves son ÚNICAS e INMUTABLES (strings, números, tuplas).
-   - Los valores pueden ser cualquier cosa (y repetirse).
-   - NO están ordenados por posición, se accede por CLAVE.
-
-2. SINTAXIS
-   diccionario = {clave1: valor1, clave2: valor2, ...}
-
-   Ejemplo:
-   edades = {"Ana": 30, "Luis": 25, "Sofía": 28}
-
-3. ACCESO
-   edades["Ana"]        -> 30
-   edades.get("Pedro")  -> None (no da error si no existe)
-   edades.get("Pedro", 0) -> 0 (valor por defecto)
-
-4. AGREGAR / MODIFICAR
-   edades["Carlos"] = 40      # agrega nuevo par
-   edades["Ana"] = 31         # modifica valor existente
-
-5. ELIMINAR
-   del edades["Luis"]         # borra el par completo
-   edades.pop("Sofía")        # borra y devuelve el valor
-
-6. MÉTODOS ÚTILES
-   dic.keys()      -> todas las claves
-   dic.values()    -> todos los valores
-   dic.items()     -> pares (clave, valor) como tuplas
-   "Ana" in dic    -> True si la clave existe
-
-7. RECORRIDO
-   for clave in dic:
-       print(clave, dic[clave])
-
-   for clave, valor in dic.items():
-       print(clave, valor)
-
-8. DICCIONARIO VACÍO
-   dic = {}
-
-9. ¿PARA QUÉ SIRVEN?
-   - Contar frecuencias (ej: cuántas veces aparece cada letra)
-   - Asociar datos (ej: nombre -> edad, producto -> precio)
-   - Buscar información rápido por clave (mucho más rápido que una lista)
-"""
-"""
 66. Dada `letras = ['a', 'b', 'a', 'c', 'b', 'a', 'd', 'c',
     'a', 'b']`:
     construí un "diccionario manual" usando dos listas paralelas:
     `letras_unicas` y `cantidades`. Para cada letra única,
     guardá su cantidad. Mostrá ambas listas.
 """
-letras = ['a', 'b', 'a', 'c', 'b', 'a', 'd', 'c','a', 'b']
+"""
+EJERCICIO 66 — Diccionario manual con dos listas paralelas
+"""
+
+#! Paso 1: lista original con letras repetidas
+letras = ['a', 'b', 'a', 'c', 'b', 'a', 'd', 'c', 'a', 'b']
+
+#! Paso 2: crear la lista de letras únicas (sin repetir)
+letras_unicas = []
+
+for letra in letras:
+    if letra not in letras_unicas:      #* si todavía no está, la agrego
+        letras_unicas.append(letra)
+
+print(f"La lista de Letras únicas es: {letras_unicas}")
+
+#! Paso 3: crear la lista de cantidades
+cantidades = []
+
+for letra in letras_unicas:
+    cantidad = letras.count(letra)      #* cuento cuántas veces aparece
+    cantidades.append(cantidad)
+
+print(f"Las Cantidades de esas letras son: {cantidades}")
+
+#! Paso 4: mostrar el resultado final de todo el código utilizado:
+print("-" *30)
+for letra, cantidad in zip(letras_unicas, cantidades):
+    print(f"La letra '{letra}' aparece {cantidad} veces")
 
 
+"""
+🔍 Explicación línea por línea
 
-
-
-
-
++----------------------------+-------------------------------------------------------------+
+| Línea                      | Qué hace                                                    |
++----------------------------+-------------------------------------------------------------+
+| letras_unicas = []         | Creo una lista vacía donde voy a poner cada letra una vez   |
++----------------------------+-------------------------------------------------------------+
+| for letra in letras:       | Recorro la lista original letra por letra                   |
++----------------------------+-------------------------------------------------------------+
+| if letra not in            | Pregunto: ¿esta letra ya la agregué? Si NO está, la agrego  |
+|    letras_unicas:          |                                                             |
++----------------------------+-------------------------------------------------------------+
+| letras_unicas.append(letra)| Agrego la letra a la lista de únicas                       |
++----------------------------+-------------------------------------------------------------+
+| cantidades = []            | Creo otra lista vacía para las cantidades                   |
++----------------------------+-------------------------------------------------------------+
+| for letra in letras_unicas:| Recorro cada letra única                                    |
++----------------------------+-------------------------------------------------------------+
+| letras.count(letra)        | Cuento cuántas veces aparece esa letra en la lista original |
++----------------------------+-------------------------------------------------------------+
+| cantidades.append(cantidad)| Guardo ese número en la lista de cantidades                 |
++----------------------------+-------------------------------------------------------------+
+"""
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
