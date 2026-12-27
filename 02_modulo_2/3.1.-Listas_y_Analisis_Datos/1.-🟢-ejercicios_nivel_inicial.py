@@ -747,9 +747,6 @@ print("-" * 30)
     `letras_unicas` y `cantidades`. Para cada letra única,
     guardá su cantidad. Mostrá ambas listas.
 """
-"""
-EJERCICIO 66 — Diccionario manual con dos listas paralelas
-"""
 
 #! Paso 1: lista original con letras repetidas
 letras = ['a', 'b', 'a', 'c', 'b', 'a', 'd', 'c', 'a', 'b']
@@ -763,7 +760,7 @@ for letra in letras:
 
 print(f"La lista de Letras únicas es: {letras_unicas}")
 
-#! Paso 3: crear la lista de cantidades
+#! Paso 3: crear la lista de cantidades de esas letras
 cantidades = []
 
 for letra in letras_unicas:
@@ -772,36 +769,30 @@ for letra in letras_unicas:
 
 print(f"Las Cantidades de esas letras son: {cantidades}")
 
+"""
+🔍 Explicación línea por línea
+
+letras = ['a', 'b', 'a', 'c', 'b', 'a', 'd', 'c', 'a', 'b']
+
+Línea                          | Qué hace
+-------------------------------|---------------------------------------------------------
+#! letras_unicas = []          | Creo una lista vacía donde voy a poner cada letra una vez
+for letra in letras:           | Recorro la lista original letra por letra
+if letra not in letras_unicas: | Pregunto: ¿esta letra ya la agregué? Si NO está, la agrego
+letras_unicas.append(letra)    | Agrego la letra a la lista de únicas
+-----------------------------------------------------------------------------------------
+#* cantidades = []             | Creo otra lista vacía para las cantidades
+for letra in letras_unicas:    | Recorro cada letra única
+letras.count(letra)            | Cuento cuántas veces aparece esa letra en la lista original
+cantidades.append(cantidad)    | Guardo ese número en la lista de cantidades
+-----------------------------------------------------------------------------------------
+"""
 #! Paso 4: mostrar el resultado final de todo el código utilizado:
 print("-" *30)
 for letra, cantidad in zip(letras_unicas, cantidades):
     print(f"La letra '{letra}' aparece {cantidad} veces")
 
 
-"""
-🔍 Explicación línea por línea
-
-+----------------------------+-------------------------------------------------------------+
-| Línea                      | Qué hace                                                    |
-+----------------------------+-------------------------------------------------------------+
-| letras_unicas = []         | Creo una lista vacía donde voy a poner cada letra una vez   |
-+----------------------------+-------------------------------------------------------------+
-| for letra in letras:       | Recorro la lista original letra por letra                   |
-+----------------------------+-------------------------------------------------------------+
-| if letra not in            | Pregunto: ¿esta letra ya la agregué? Si NO está, la agrego  |
-|    letras_unicas:          |                                                             |
-+----------------------------+-------------------------------------------------------------+
-| letras_unicas.append(letra)| Agrego la letra a la lista de únicas                       |
-+----------------------------+-------------------------------------------------------------+
-| cantidades = []            | Creo otra lista vacía para las cantidades                   |
-+----------------------------+-------------------------------------------------------------+
-| for letra in letras_unicas:| Recorro cada letra única                                    |
-+----------------------------+-------------------------------------------------------------+
-| letras.count(letra)        | Cuento cuántas veces aparece esa letra en la lista original |
-+----------------------------+-------------------------------------------------------------+
-| cantidades.append(cantidad)| Guardo ese número en la lista de cantidades                 |
-+----------------------------+-------------------------------------------------------------+
-"""
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
@@ -812,6 +803,15 @@ print("-" * 30)
     'muy_bajo' (< 1.0), 'bajo' (1.0 a 1.49), 'normal'
     (1.5 a 2.0), 'alto' (> 2.0).
 """
+pesos = [1.2, 1.5, 0.9, 2.1, 1.8, 1.3, 1.6, 1.4, 1.7, 1.1]
+
+muy_bajo = len([m for m in pesos if m < 1.0])
+bajo = len([b for b in pesos if b >= 1.0 and b <= 1.49])
+normal = len([n for n in pesos if n >= 1.5 and n <= 2.0])
+alto = len([a for a in pesos if a > 2.0])
+
+print(f"Los rangos son: muy_bajos= {muy_bajo}, bajo= {bajo}, normal= {normal} y alto= {alto}")
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
