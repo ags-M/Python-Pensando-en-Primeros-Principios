@@ -484,7 +484,7 @@ print(f"La lista de productos unicos es: {unicos}")
 
 """
 TRACEO:
-
+-------------------------------------------------------------------------------
 Iter  producto    unicos ANTES                       not in?   Acción
 ----  ----------  ---------------------------------  --------  ----------------
  1    leche       []                                 True      → agrega leche
