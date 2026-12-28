@@ -11,7 +11,7 @@ print("-" * 30)
   #! Todo con Python puro (sin pandas ni numpy).
   # ============================================================
   
-BLOQUE 1 — Estadística descriptiva básica (41 a 50)
+#^ BLOQUE 1 — Estadística descriptiva básica (41 a 50)
 ----------------------------------------------------
 41. Dada `temps = [36.5, 37.0, 36.8, 37.2, 36.9, 37.1, 36.7,
     37.3, 36.6, 37.0]` (temperaturas corporales en °C):
@@ -402,7 +402,7 @@ Edad normalizada:[0.0, 0.29,0.17,0.58,1.0, 0.12,0.35,0.23,0.47,0.76]
 print("-" * 30)
 #-------------------------------------------- 
 """
-BLOQUE 2 — Filtrado y selección de datos (51 a 60)
+#^ BLOQUE 2 — Filtrado y selección de datos (51 a 60)
 --------------------------------------------------
 51. Dada `ventas = [150, 200, 80, 300, 120, 250, 90, 180,
     220, 60]` (ventas diarias en pesos):
@@ -616,7 +616,7 @@ print(f"La lista de temperaturas normales es: {normales}")
 print("-" * 30)
 #-------------------------------------------- 
 """
-BLOQUE 3 — Conteos, frecuencias y agrupaciones (61 a 70)
+#^ BLOQUE 3 — Conteos, frecuencias y agrupaciones (61 a 70)
 ---------------------------------------------------------
 61. Dada `notas = [8, 7, 9, 6, 10, 5, 8, 7, 9, 6, 8, 7]`:
     contá cuántos alumnos aprobaron (nota >= 6) y cuántos
@@ -927,12 +927,11 @@ RESULTADO VISUAL:
 12 chars      8 chars
 
 """
-
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
 """
-BLOQUE 4 — Series temporales y tendencias (71 a 80)
+#^ BLOQUE 4 — Series temporales y tendencias (71 a 80)
 ---------------------------------------------------
 71. Dada `ventas_semana = [150, 200, 180, 220, 250, 300, 280]`
     (ventas de lunes a domingo):
