@@ -889,7 +889,44 @@ print("-" * 30)
 """
 notas = [8, 7, 9, 6, 10, 5, 8, 7, 9, 6, 8, 7]
 
+#!  Conteo por intervalo
+i1 = len([n for n in notas if 0 <= n <= 2])
+i2 = len([n for n in notas if 3 <= n <= 4])
+i3 = len([n for n in notas if 5 <= n <= 6])
+i4 = len([n for n in notas if 7 <= n <= 8])
+i5 = len([n for n in notas if 9 <= n <= 10])
 
+#! Tabla con f-strings alineadas (PEDIRLE A LA IA QUE TE DE ESTE CODIGO DE ESTRUCTURA)
+print(f"{'Intervalo':<12} | {'Cantidad':>8}")
+print("-" * 24)
+print(f"{'[0 - 2]':<12} | {i1:>8}")
+print(f"{'[3 - 4]':<12} | {i2:>8}")
+print(f"{'[5 - 6]':<12} | {i3:>8}")
+print(f"{'[7 - 8]':<12} | {i4:>8}")
+print(f"{'[9 - 10]':<12} | {i5:>8}")
+print("-" * 24)
+print(f"{'TOTAL':<12} | {i1 + i2 + i3 + i4 + i5:>8}")
+
+"""
+============================================
+SINTAXIS GENERAL DE ALINEACIÓN EN F-STRINGS *** explicacion ***
+============================================
+
+# LÍNEA 1: Encabezado
+#! print(f"{'Intervalo':<12} | {'Cantidad':>8}")
+
+DESARME:
+'Intervalo'  -> string literal
+:<12         -> SIN carácter de relleno (usa espacios) + IZQUIERDA + ancho 12
+" | "        -> separador literal (3 caracteres)
+'Cantidad'   -> string literal
+:>8          -> SIN carácter de relleno (usa espacios) + DERECHA + ancho 8
+
+RESULTADO VISUAL:
+"Intervalo   | Cantidad"
+12 chars      8 chars
+
+"""
 
 #--------------------------------------------
 print("-" * 30)
