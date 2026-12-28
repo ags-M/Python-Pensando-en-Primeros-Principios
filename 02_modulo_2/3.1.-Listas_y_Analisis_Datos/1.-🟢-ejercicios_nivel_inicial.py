@@ -852,13 +852,16 @@ c = palabras.count("python")
 print(f"Las frecuencias de hola es: {a}, la de mundo es: {b} y la de python es: {c}")
 print("-"*30)
 """
-⚠️ Lo que hay que corregir
-Tu solución tiene dos problemas:
-
-No es escalable: si la lista tuviera 50 palabras distintas, tendrías que escribir 50 líneas de código. 
-El ejercicio pide una solución general que funcione con cualquier lista.
-No ordenaste por frecuencia: el enunciado pedía "ordenar por count de mayor a menor".
-
+⚠️ #! Lo que hay que corregir:
+#! ---------------------------------------------
+#* Tu solución tiene dos problemas:
+------------------------------------------------
+#^ No es escalable: si la lista tuviera 50 palabras distintas, tendrías que escribir 50 líneas de código. 
+------------------------------------------------
+#* El ejercicio pide una solución general que funcione con cualquier lista.
+------------------------------------------------
+#^ No ordenaste por frecuencia: el enunciado pedía "ordenar por count de mayor a menor".
+------------------------------------------------
 """
 """
 🎯 Solución 1: Con Counter (la esperada en este módulo)
@@ -866,14 +869,12 @@ No ordenaste por frecuencia: el enunciado pedía "ordenar por count de mayor a m
 from collections import Counter
 
 palabras = ['hola', 'mundo', 'hola', 'python','mundo', 'hola', 'hola', 'python']
-
 #* Counter cuenta todo automáticamente y devuelve un objeto especial
 frecuencias = Counter(palabras)
-
 #* .most_common(3) devuelve las 3 más frecuentes, ya ordenadas
 mas_frecuentes = frecuencias.most_common(3)
-
 print("Las 3 palabras más frecuentes:")
+
 for palabra, cantidad in mas_frecuentes:
     print(f"  {palabra}: {cantidad} veces")
 
@@ -885,8 +886,11 @@ print("-" * 30)
     construí una "tabla de distribución" con 5 intervalos:
     [0-2], [3-4], [5-6], [7-8], [9-10]. Contá cuántas notas
     caen en cada intervalo y mostrá la tabla.
-
 """
+notas = [8, 7, 9, 6, 10, 5, 8, 7, 9, 6, 8, 7]
+
+
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
