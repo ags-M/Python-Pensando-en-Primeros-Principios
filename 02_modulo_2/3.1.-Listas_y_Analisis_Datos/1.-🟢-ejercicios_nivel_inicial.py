@@ -846,12 +846,36 @@ print("-" * 30)
 """
 palabras = ['hola', 'mundo', 'hola', 'python','mundo', 'hola', 'hola', 'python']
 
+a = palabras.count("hola")
+b = palabras.count("mundo")
+c = palabras.count("python")
+print(f"Las frecuencias de hola es: {a}, la de mundo es: {b} y la de python es: {c}")
+print("-"*30)
+"""
+⚠️ Lo que hay que corregir
+Tu solución tiene dos problemas:
 
+No es escalable: si la lista tuviera 50 palabras distintas, tendrías que escribir 50 líneas de código. 
+El ejercicio pide una solución general que funcione con cualquier lista.
+No ordenaste por frecuencia: el enunciado pedía "ordenar por count de mayor a menor".
 
+"""
+"""
+🎯 Solución 1: Con Counter (la esperada en este módulo)
+"""
+from collections import Counter
 
+palabras = ['hola', 'mundo', 'hola', 'python','mundo', 'hola', 'hola', 'python']
 
+#* Counter cuenta todo automáticamente y devuelve un objeto especial
+frecuencias = Counter(palabras)
 
+#* .most_common(3) devuelve las 3 más frecuentes, ya ordenadas
+mas_frecuentes = frecuencias.most_common(3)
 
+print("Las 3 palabras más frecuentes:")
+for palabra, cantidad in mas_frecuentes:
+    print(f"  {palabra}: {cantidad} veces")
 
 #--------------------------------------------
 print("-" * 30)
