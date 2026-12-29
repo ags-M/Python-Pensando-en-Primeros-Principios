@@ -19,7 +19,7 @@ print("-" * 50)
 
 numeros = [10, 20, 30, 40, 50]
 primero = numeros[0]
-ultimo = numeros[4]
+ultimo = numeros[-1]
 print(f"El primer elemento es: {primero}")
 print(f"El ultimo elemento es: {ultimo}")
 
