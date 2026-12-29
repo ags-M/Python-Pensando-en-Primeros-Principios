@@ -1,5 +1,7 @@
-#__________________________________________________________
+
 """
+📘 Lección 6 — Listas (Teórico completo)
+
 LISTAS EN PYTHON — RESUMEN TEÓRICO
 ===================================
 
