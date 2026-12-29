@@ -896,7 +896,7 @@ i3 = len([n for n in notas if 5 <= n <= 6])
 i4 = len([n for n in notas if 7 <= n <= 8])
 i5 = len([n for n in notas if 9 <= n <= 10])
 
-#! Tabla con f-strings alineadas (PEDIRLE A LA IA QUE TE DE ESTE CODIGO DE ESTRUCTURA)
+#! Tabla con f-strings alineadas (PEDIRLE A LA IA QUE TE escriba ESTE CODIGO DE ESTRUCTURA)
 print(f"{'Intervalo':<12} | {'Cantidad':>8}")
 print("-" * 24)
 print(f"{'[0 - 2]':<12} | {i1:>8}")
@@ -938,6 +938,18 @@ print("-" * 30)
     calculá el promedio diario y mostrá qué días estuvieron
     por encima del promedio.
 """
+dias = ("lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo")
+ventas_semana = [150, 200, 180, 220, 250, 300, 280]
+
+#* Calcular promedio
+promedio = round(sum(ventas_semana) / len(ventas_semana), 2)
+print(f"Promedio diario: {promedio}")
+
+#* Recorrer día y venta al mismo tiempo
+for dia, venta in zip(dias, ventas_semana):
+    if venta > promedio:
+        print(f"{dia}: {venta} (por encima del promedio)")
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
@@ -947,6 +959,32 @@ print("-" * 30)
     ventas[2] - ventas[1], ...). Guardá las diferencias en
     una lista `delta` y mostrala.
 """
+
+ventas_semana = [150, 200, 180, 220, 250, 300, 280]
+
+#? TRACEO 
+dif1 = ventas_semana[1] - ventas_semana[0] #! ITERACION CON ventas_semana[i + 1] - ventas_semana[i]
+dif2 = ventas_semana[2] - ventas_semana[1]
+dif3 = ventas_semana[3] - ventas_semana[2]
+dif4 = ventas_semana[4] - ventas_semana[3]
+dif5 = ventas_semana[5] - ventas_semana[4]
+dif6 = ventas_semana[6] - ventas_semana[5]
+
+  
+#!📝 codigo
+
+#*📌 Pensamiento clave: cada vez que escribas dif1, dif2, que son variables... parate y preguntate:
+#* "¿puedo reemplazar esto con un bucle?". Esa es la esencia de programar.
+
+ventas_semana = [150, 200, 180, 220, 250, 300, 280]
+
+delta = []
+for i in range(len(ventas_semana) - 1): #! Cantidad de elementos: 7 → len(ventas_semana) = 7
+#! PERO LOS índices válidos: 0, 1, 2, 3, 4, 5, 6 (el último es 6, NO 7) POR ESO EL - 1
+    diferencia = ventas_semana[i + 1] - ventas_semana[i] #* SON LOS VALORES ITERABLES
+    delta.append(diferencia)
+print(f"delta: {delta}")
+      
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
@@ -954,6 +992,16 @@ print("-" * 30)
 73. Con `delta` del ejercicio anterior, contá cuántos días
     las ventas subieron (delta > 0) y cuántos bajaron (delta < 0).
 """
+dias = ("lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo")
+delta = [50, -20, 40, 30, 50, -20]
+contador = 0
+for dia, d in zip(dias, delta):
+    if d > 0:
+      print(f"El {dia} con: {d}")   
+      contador += 1
+       
+print(f"En total {contador} dias las ventas subieron")
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
@@ -964,6 +1012,13 @@ print("-" * 30)
     encontrá en qué índice (momento del día) se registró la
     temperatura máxima. Usá un for con enumerate.
 """
+temps_dia = [36.5, 36.7, 36.9, 37.1, 37.3, 37.0, 36.8, 37.2, 37.5, 37.8, 38.0, 37.9]
+
+
+
+
+
+
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
