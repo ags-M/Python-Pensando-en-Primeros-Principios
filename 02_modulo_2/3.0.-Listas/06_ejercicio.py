@@ -83,7 +83,6 @@ print(n_minus) #* Salida: ['ana', 'luis', 'sofia', 'carlos', 'maria']
 #* Filtrar → quedarse con algunos elementos (usa if con condición real)
 #! Transformar → modificar todos los elementos (no usa if, solo aplica el método)
 
-
 """
 
 #--------------------------------------------
