@@ -11,7 +11,7 @@ print("-" * 50)
 
 nombres = ["Ana", "Luis", "Sofía"]
 for n in nombres:
-    print(n, end=" ")
+    print(n)
     
 #--------------------------------------------
 print("-" * 50)
@@ -20,13 +20,10 @@ print("-" * 50)
 # --- EJERCICIO 22 ---
 # Dada `numeros = [10, 20, 30, 40]` 
 # imprimí cada número multiplicado por 2.
-#--------------------------------------------
-print("-" * 50)
-#--------------------------------------------
 
 numeros = [10, 20, 30, 40]
 for n in numeros:
-    print(n * 2, end= ", ")
+    print(n * 2)
 
 #--------------------------------------------
 print("-" * 50)
@@ -36,16 +33,13 @@ print("-" * 50)
 # --- EJERCICIO 23 ---
 # Dada `palabras = ("python", "es", "genial")` (tupla) imprimí cada palabra
 # junto con su longitud, usando f-string.
-
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
 
 palabras = ("python", "es", "genial")
-a = len("python")
-b = len("es")
-c = len("genial")
-print(f"python tiene: {a}, es tiene: {b} y genial tiene: {c}")
+for p in palabras:
+    print(f"{p} tiene {len(p)} caracteres")
 
 
 #--------------------------------------------
@@ -85,10 +79,24 @@ print(f"La cantidad es de: {contador}")
 print(f"Los números son: {mayores}")
 
 #!-------------------------------------------
+"""
+Usando otros criterios:
+
+"""
+
+mayores = []
+for n in numeros:
+    if n > 10:
+        mayores.append(n)
+print(f"Para saber usando append los mayores son: {mayores}")
+
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 
 #* Una vez que tenés la lista mayores, podés hacer muchas cosas con ella:
 
-print(f"Usando lista mayores otra manera es contar es: {len(mayores)}") #! cantidad (reemplaza al contador)
+print(f"Usando lista mayores otra manera de contar es: {len(mayores)}") #! cantidad (reemplaza al contador)
 print(sum(mayores))       # suma de los números → 32
 print(max(mayores))       # el más grande → 20
 
