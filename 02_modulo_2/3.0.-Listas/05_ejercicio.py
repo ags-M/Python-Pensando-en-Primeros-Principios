@@ -88,7 +88,7 @@ print(f"Los números son: {mayores}")
 
 #* Una vez que tenés la lista mayores, podés hacer muchas cosas con ella:
 
-print(len(mayores))       #! cantidad (reemplaza al contador)
+print(f"Usando lista mayores otra manera es contar es: {len(mayores)}") #! cantidad (reemplaza al contador)
 print(sum(mayores))       # suma de los números → 32
 print(max(mayores))       # el más grande → 20
 
