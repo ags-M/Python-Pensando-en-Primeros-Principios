@@ -35,9 +35,9 @@ print("-" * 50)
 matriz = [[1, 2], 
           [3, 4], 
           [5, 6]]
-print(f"sublista0: {matriz[0]}")
-print(f"sublista1: {matriz[1]}")
-print(f"sublista2: {matriz[2]}")
+
+for sublista in matriz:
+    print(sublista)
 
 #--------------------------------------------
 print("-" * 50)
