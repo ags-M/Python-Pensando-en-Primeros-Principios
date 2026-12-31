@@ -105,6 +105,18 @@ print("-" * 50)
 # --- EJERCICIO 6 ---
 # Dada `lista = [5, 2, 8, 1, 9, 3]` ordenala de menor a mayor
 # e imprimí el resultado.
+lista = [5, 2, 8, 1, 9, 3]
+
+#! Opción A: sorted() → devuelve una lista NUEVA, la original queda intacta
+ordenada = sorted(lista)
+print(ordenada)   # [1, 2, 3, 5, 8, 9]
+print(lista)      # [5, 2, 8, 1, 9, 3]  ← #* NO cambió por que mantiene la lista original
+
+#! Opción B: sort() → modifica la lista ORIGINAL in-place
+lista.sort()
+print(lista)      # [1, 2, 3, 5, 8, 9]  ← #* SÍ cambió NO mantiene la lista original
+
+
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
@@ -113,6 +125,11 @@ print("-" * 50)
 # Dada `texto = "   Hola Mundo   "` quitale los espacios
 # del inicio y final, y luego capitalizalo.
 # Imprimí el resultado.
+
+texto = "   Hola Mundo   "
+t_corregido = texto.strip().capitalize()
+print(f"El texto corregido es: '{t_corregido}'")
+
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
@@ -121,12 +138,23 @@ print("-" * 50)
 # Dada `lista = [1, 2, 2, 3, 2, 4]` contá cuántas veces aparece el 2
 # e imprimí el resultado.
 
+lista = [1, 2, 2, 3, 2, 4]
+conteo = lista.count(2)
+print(f"El numero dos aparece: {conteo} veces")
+
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
+
 # --- EJERCICIO 9 ---
 # Dada `frase = "python es genial"` dividila en palabras
 # usando split() e imprimí la lista resultante.
+
+frase = "python es genial"
+palabras = frase.split()
+print(f"La lista formada con split es: {palabras}")
+
+
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
@@ -135,6 +163,11 @@ print("-" * 50)
 # Dada `lista = ["Ana", "Luis", "Sofía", "Carlos"]`
 # encontrá el índice donde aparece "Sofía" usando index()
 # e imprimí el resultado.
+
+lista = ["Ana", "Luis", "Sofía", "Carlos"]
+indice = lista.index("Sofía")
+print(f"El index donde aparece Sofia es: {indice}")
+
 
 #--------------------------------------------
 print("-" * 50)
