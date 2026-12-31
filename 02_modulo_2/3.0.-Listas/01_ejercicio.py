@@ -71,23 +71,35 @@ print("-" * 50)
 # --- EJERCICIO 1 ---
 # Creá una lista `nombres` con 4 nombres cualesquiera.
 # Imprimí el primer nombre y el último usando índices.
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 
 # --- EJERCICIO 2 ---
 # Dada `palabra = "python"` imprimí la longitud del string
 # y el primer carácter por separado.
 
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 # --- EJERCICIO 3 ---
 # Dada `lista = [10, 20, 30, 40, 50]` agregá el número 60 al final
 # usando append() e imprimí la lista.
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 
 # --- EJERCICIO 4 ---
 # Dada `frase = "hola mundo"` convertila a mayúsculas
 # e imprimí el resultado.
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 
 # --- EJERCICIO 5 ---
 # Dada `letras = ["a", "b", "c", "d"]` uní los elementos
 # en un solo string separado por guiones usando "-".join().
+
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------

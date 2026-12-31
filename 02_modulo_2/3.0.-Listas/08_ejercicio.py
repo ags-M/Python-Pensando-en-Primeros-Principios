@@ -101,24 +101,32 @@ print("-" * 50)
 # calculá el promedio usando un for con acumulador y len().
 # (Recordá: el promedio se calcula FUERA del for.)
 
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 # --- EJERCICIO 37 ---
 # Dada `ventas = [1500, 2300, 1800, 2100, 1900, 2500]`
 # calculá: total, promedio, y el mes con mayor venta.
 # Para el mes, usá max() e index(), y recordá sumar 1 al índice.
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 
 # --- EJERCICIO 38 ---
 # Dada `palabras = ("python", "java", "c", "javascript", "go")` (tupla)
 # encontrá la palabra más larga usando max() con key=len.
 # Imprimí la palabra y su longitud.
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 
 # --- EJERCICIO 39 ---
 # Dada `numeros = [5, 2, 8, 1, 9, 3, 7, 4, 6]`
 # devolvé una nueva lista con los 3 números más grandes.
 # (Pista: usá sorted() y slicing con índices negativos [-3:].)
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 
 # --- EJERCICIO 40 ---
 # Dada una tupla de tuplas:
@@ -126,3 +134,7 @@ print("-" * 50)
 # calculá el promedio de cada alumno e imprimí:
 # "Ana: 8.00", "Luis: 7.00", "Sofía: 9.67"
 # (Usá un for, un acumulador interno, y f-string con formato .2f)
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
+

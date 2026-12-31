@@ -115,24 +115,36 @@ print("-" * 50)
 # Dada `numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]`
 # creá una nueva lista llamada `impares` que contenga solo los impares.
 # (Usá for + if + append)
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 
 # --- EJERCICIO 22 ---
 # Dada `palabras = ["hola", "adios", "python", "algo", "mundo"]`
 # creá una nueva lista con las palabras que tienen más de 4 letras.
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 
 # --- EJERCICIO 23 ---
 # Dada `temperaturas = (22, 25, 18, 30, 15, 28, 20)` (tupla)
 # creá una nueva lista con las temperaturas menores o iguales a 22.
 
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 # --- EJERCICIO 24 ---
 # Dada `texto = "abc123def456"` creá una nueva lista
 # solo con los caracteres que son dígitos (usá isdigit()).
 
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 # --- EJERCICIO 25 ---
 # Dada `nombres = ["Ana", "luis", "SOFIA", "Carlos", "maria"]`
 # creá una nueva lista con los nombres que empiezan con vocal.
 # (Pista: usá lower() y startswith() con una tupla de vocales.)
+
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------

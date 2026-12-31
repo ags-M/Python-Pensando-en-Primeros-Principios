@@ -105,25 +105,37 @@ print("-" * 50)
 # --- EJERCICIO 6 ---
 # Dada `lista = [5, 2, 8, 1, 9, 3]` ordenala de menor a mayor
 # e imprimí el resultado.
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 
 # --- EJERCICIO 7 ---
 # Dada `texto = "   Hola Mundo   "` quitale los espacios
 # del inicio y final, y luego capitalizalo.
 # Imprimí el resultado.
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 
 # --- EJERCICIO 8 ---
 # Dada `lista = [1, 2, 2, 3, 2, 4]` contá cuántas veces aparece el 2
 # e imprimí el resultado.
 
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 # --- EJERCICIO 9 ---
 # Dada `frase = "python es genial"` dividila en palabras
 # usando split() e imprimí la lista resultante.
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 
 # --- EJERCICIO 10 ---
 # Dada `lista = ["Ana", "Luis", "Sofía", "Carlos"]`
 # encontrá el índice donde aparece "Sofía" usando index()
 # e imprimí el resultado.
+
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------

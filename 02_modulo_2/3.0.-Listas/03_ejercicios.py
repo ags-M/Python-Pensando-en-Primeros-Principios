@@ -73,23 +73,34 @@ print("-" * 50)
 # --- EJERCICIO 11 ---
 # Dada `numeros = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]`
 # obtené una sublista con los elementos del índice 3 al 7 (sin incluir el 7).
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 
 # --- EJERCICIO 12 ---
 # Dada `palabra = "programacion"` obtené los primeros 4 caracteres
 # usando slicing.
 
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 # --- EJERCICIO 13 ---
 # Dada `numeros = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]`
 # obtené los elementos en posiciones impares (índices 1, 3, 5, 7, 9)
 # usando slicing con step.
 
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 # --- EJERCICIO 14 ---
 # Dada `palabra = "murcielago"` invertí el string usando slicing.
 
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 # --- EJERCICIO 15 ---
 # Dada `numeros = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]`
 # obtené los últimos 3 elementos usando slicing con índices negativos.
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------

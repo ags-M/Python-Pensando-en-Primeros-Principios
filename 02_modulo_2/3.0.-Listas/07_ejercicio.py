@@ -106,27 +106,38 @@ print("-" * 50)
 # devolvé una nueva lista con las longitudes de cada palabra.
 # (Usá un for + append con len().)
 
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 # --- EJERCICIO 32 ---
 # Dada `tupla = ("hola", "mundo", "python")`
 # uní los elementos en un solo string separado por espacios
 # usando " ".join().
 
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 # --- EJERCICIO 33 ---
 # Dada `matriz = [[1, 2], [3, 4], [5, 6]]`
 # sumá todos los números usando un for anidado.
 # (Fuera de los for, imprimí el total.)
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 
 # --- EJERCICIO 34 ---
 # Dada `frase = "anita lava la tina"`
 # verificá si es palíndromo (se lee igual al revés, ignorando espacios).
 # (Pista: quitá los espacios con replace, convertí a minúsculas,
 #  y compará con [::-1].)
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 
 # --- EJERCICIO 35 ---
 # Dada `lista = [1, 2, 3]` y `tupla = (4, 5, 6)`
 # convertí la tupla a lista, concatená ambas, y devolvé una tupla final
 # con el resultado. Imprimila.
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
