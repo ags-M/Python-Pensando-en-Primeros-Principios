@@ -58,9 +58,36 @@ mixta = [1, "hola", 3.14, True]
 for m in mixta:
     print(f"Cada elemento con su tipo es: {m} {type(m)}")
 
-
-
-
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
+
+#* 📘 Refuerzo General — Ejercicios Integradores
+# ============================================
+# BLOQUE 1 de 8 — LISTAS + STRINGS BÁSICOS
+# ============================================
+
+
+# --- EJERCICIO 1 ---
+# Creá una lista `nombres` con 4 nombres cualesquiera.
+# Imprimí el primer nombre y el último usando índices.
+
+
+# --- EJERCICIO 2 ---
+# Dada `palabra = "python"` imprimí la longitud del string
+# y el primer carácter por separado.
+
+
+# --- EJERCICIO 3 ---
+# Dada `lista = [10, 20, 30, 40, 50]` agregá el número 60 al final
+# usando append() e imprimí la lista.
+
+
+# --- EJERCICIO 4 ---
+# Dada `frase = "hola mundo"` convertila a mayúsculas
+# e imprimí el resultado.
+
+
+# --- EJERCICIO 5 ---
+# Dada `letras = ["a", "b", "c", "d"]` uní los elementos
+# en un solo string separado por guiones usando "-".join().

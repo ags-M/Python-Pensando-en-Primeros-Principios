@@ -94,3 +94,36 @@ print(f"El indice 1 eliminado de la lista es: {indice_1}")
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
+
+#* 📘 Refuerzo General — Ejercicios Integradores
+
+# ============================================
+# BLOQUE 2 de 8 — MÉTODOS DE LISTA + STRING
+# ============================================
+
+
+# --- EJERCICIO 6 ---
+# Dada `lista = [5, 2, 8, 1, 9, 3]` ordenala de menor a mayor
+# e imprimí el resultado.
+
+
+# --- EJERCICIO 7 ---
+# Dada `texto = "   Hola Mundo   "` quitale los espacios
+# del inicio y final, y luego capitalizalo.
+# Imprimí el resultado.
+
+
+# --- EJERCICIO 8 ---
+# Dada `lista = [1, 2, 2, 3, 2, 4]` contá cuántas veces aparece el 2
+# e imprimí el resultado.
+
+
+# --- EJERCICIO 9 ---
+# Dada `frase = "python es genial"` dividila en palabras
+# usando split() e imprimí la lista resultante.
+
+
+# --- EJERCICIO 10 ---
+# Dada `lista = ["Ana", "Luis", "Sofía", "Carlos"]`
+# encontrá el índice donde aparece "Sofía" usando index()
+# e imprimí el resultado.

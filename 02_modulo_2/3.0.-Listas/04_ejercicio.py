@@ -72,3 +72,37 @@ print(sublista)
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
+
+#* 📘 Refuerzo General — Ejercicios Integradores
+
+# ============================================
+# BLOQUE 4 de 8 — BUCLES FOR
+# ============================================
+
+
+# --- EJERCICIO 16 ---
+# Dada `numeros = [10, 20, 30, 40, 50]` imprimí cada número
+# multiplicado por 3 usando un for.
+
+
+# --- EJERCICIO 17 ---
+# Dada `palabras = ("python", "es", "genial")` (tupla)
+# imprimí cada palabra junto con su longitud usando f-string.
+
+
+# --- EJERCICIO 18 ---
+# Dada `numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]`
+# calculá la suma de todos usando un for con acumulador.
+# (Fuera del for, imprimí el total.)
+
+
+# --- EJERCICIO 19 ---
+# Dada `palabra = "python"` imprimí cada carácter en una línea
+# usando un for.
+
+
+# --- EJERCICIO 20 ---
+# Dada `numeros = [5, 12, 8, 20, 3, 15, 7]`
+# contá cuántos números son mayores a 10 usando un for con contador.
+# (Fuera del for, imprimí la cantidad.)
+

@@ -88,3 +88,35 @@ print(n_minus) #* Salida: ['ana', 'luis', 'sofia', 'carlos', 'maria']
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
+
+
+#* 📘 Refuerzo General — Ejercicios Integradores
+
+# ============================================
+# BLOQUE 6 de 8 — TUPLAS
+# ============================================
+
+
+# --- EJERCICIO 26 ---
+# Creá una tupla `coordenadas` con los valores (10, 20, 30).
+# Imprimí el segundo elemento.
+
+
+# --- EJERCICIO 27 ---
+# Dada `t = (1, 2, 3, 4, 5, 6, 7, 8)`
+# usá slicing para obtener la sub-tupla (3, 4, 5).
+
+
+# --- EJERCICIO 28 ---
+# Dada `t = (1, 2, 2, 3, 2, 4)` contá cuántas veces aparece el 2
+# usando count().
+
+
+# --- EJERCICIO 29 ---
+# Desempaquetá la tupla (10, 20, 30) en tres variables `a`, `b`, `c`.
+# Imprimí las tres variables.
+
+
+# --- EJERCICIO 30 ---
+# Dada `t = (1, 2, 3)` y `t2 = (4, 5, 6)`
+# concatená ambas tuplas en una nueva tupla `t3` e imprimila.
