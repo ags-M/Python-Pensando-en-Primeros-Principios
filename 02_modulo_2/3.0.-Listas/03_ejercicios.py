@@ -69,10 +69,15 @@ print("-" * 50)
 # BLOQUE 3 de 8 — SLICING
 # ============================================
 
-
 # --- EJERCICIO 11 ---
 # Dada `numeros = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]`
 # obtené una sublista con los elementos del índice 3 al 7 (sin incluir el 7).
+
+numeros = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+sublista = numeros[3:8]
+print(f"La sublista es: {sublista}")
+
+
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
@@ -81,13 +86,23 @@ print("-" * 50)
 # Dada `palabra = "programacion"` obtené los primeros 4 caracteres
 # usando slicing.
 
+palabra = "programacion"
+rebanada = palabra[:4]
+print(rebanada)
+
+
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
+
 # --- EJERCICIO 13 ---
 # Dada `numeros = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]`
 # obtené los elementos en posiciones impares (índices 1, 3, 5, 7, 9)
 # usando slicing con step.
+
+numeros = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+resultado = numeros[1::2]
+print(resultado)
 
 #--------------------------------------------
 print("-" * 50)
@@ -95,12 +110,21 @@ print("-" * 50)
 # --- EJERCICIO 14 ---
 # Dada `palabra = "murcielago"` invertí el string usando slicing.
 
+palabra = "murcielago"
+inv = palabra[::-1]
+print(inv)
+
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
 # --- EJERCICIO 15 ---
 # Dada `numeros = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]`
 # obtené los últimos 3 elementos usando slicing con índices negativos.
+
+numeros = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+ultimos_tres = numeros[-3:]
+print(ultimos_tres) #! Salida: [7, 8, 9]
+
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
