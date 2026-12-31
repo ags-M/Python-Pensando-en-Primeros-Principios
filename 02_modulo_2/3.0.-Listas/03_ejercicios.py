@@ -74,7 +74,7 @@ print("-" * 50)
 # obtené una sublista con los elementos del índice 3 al 7 (sin incluir el 7).
 
 numeros = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
-sublista = numeros[3:8]
+sublista = numeros[3:7]
 print(f"La sublista es: {sublista}")
 
 
