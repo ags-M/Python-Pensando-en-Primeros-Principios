@@ -1,25 +1,95 @@
 # ============================================
 # BLOQUE 7 de 8 — LISTAS ANIDADAS Y COMBINADAS
 # ============================================
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 
 # --- EJERCICIO 31 ---
 # Dada `matriz = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]` imprimí el valor 5.
 
+matriz = [[1, 2, 3], 
+          [4, 5, 6], 
+          [7, 8, 9]]
+print(f"Lo solicitado es el valor: {matriz[1][1]}")
 
+
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 # --- EJERCICIO 32 ---
 # Con la misma matriz, imprimí el valor 9.
 
+matriz = [[1, 2, 3], 
+          [4, 5, 6], 
+          [7, 8, 9]]
 
+print(f"Lo solicitado es el valor: {matriz[2][2]}")
+
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 # --- EJERCICIO 33 ---
 # Dada `matriz = [[1, 2], [3, 4], [5, 6]]` imprimí cada sublista en una línea.
 
+matriz = [[1, 2], 
+          [3, 4], 
+          [5, 6]]
+print(f"sublista0: {matriz[0]}")
+print(f"sublista1: {matriz[1]}")
+print(f"sublista2: {matriz[2]}")
 
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 # --- EJERCICIO 34 ---
 # Dada `matriz = [[1, 2], [3, 4], [5, 6]]` sumá todos los números
 # usando un for anidado (for dentro de for).
+"""
+🔑 La lógica del for anidado
+Necesitamos dos bucles, uno dentro del otro:
+For externo: recorre cada fila de la matriz
+For interno: recorre cada número dentro de esa fila
 
+traceo:
+El for externo dice: "toma la primera fila"
+El for interno dice: "ahora recorré cada número de esa fila y sumalo"
+Cuando termina el for interno, el externo pasa a la siguiente fila
+Y así hasta terminar todas las filas
+"""
+
+matriz = [[1, 2], 
+          [3, 4], 
+          [5, 6]]
+
+#* Paso 1: creo el acumulador (empieza en 0)
+total = 0
+
+#* Paso 2: for externo → recorre cada fila
+for fila in matriz:
+    # Paso 3: for interno → recorre cada número de esa fila
+    for numero in fila:
+        # Paso 4: sumo el número al total
+        total = total + numero
+
+#* Paso 5: imprimo el resultado final
+print(f"La suma total es: {total}")
+
+
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 
 # --- EJERCICIO 35 ---
 # Dadas dos listas `a = [1, 2, 3]` y `b = [4, 5, 6]` creá una nueva lista
 # que sea la concatenación de ambas (usá el operador +).
+
+a = [1, 2, 3]
+b = [4, 5, 6]
+suma = a + b
+print(f"La concatenación de ambas es: {suma}")
+
+
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
