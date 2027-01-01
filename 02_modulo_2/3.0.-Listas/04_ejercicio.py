@@ -84,24 +84,21 @@ print("-" * 50)
 # multiplicado por 3 usando un for.
 
 numeros = [10, 20, 30, 40, 50]
-n_nueva = []
 for n in numeros:
-        n_nueva.append(n*3)
-print(n_nueva)
+    print(n * 3)
         
 
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
+
 # --- EJERCICIO 17 ---
 # Dada `palabras = ("python", "es", "genial")` (tupla)
 # imprimí cada palabra junto con su longitud usando f-string.
 
-palabras = ("python", "es", "genial")
+palabras = ("python")
 for palabra in palabras:
-    len(palabra)
-    print(f"La palabra: '{palabra}' tiene una longuitud igual a: {len(palabra)} caracteres")
-
+    print(f"La palabra: '{palabra}' tiene una longitud igual a: {len(palabra)} caracteres")
 
 
 #--------------------------------------------
@@ -122,6 +119,8 @@ print(f"La suma de los numeros es igual a: {acumulador}")
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
+
+
 # --- EJERCICIO 19 ---
 # Dada `palabra = "python"` imprimí cada carácter en una línea
 # usando un for.
@@ -134,6 +133,8 @@ for letra in palabra:
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
+
+
 # --- EJERCICIO 20 ---
 # Dada `numeros = [5, 12, 8, 20, 3, 15, 7]`
 # contá cuántos números son mayores a 10 usando un for con contador.
