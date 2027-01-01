@@ -97,7 +97,7 @@ print("-" * 50)
 #* 📘 Refuerzo General — Ejercicios Integradores
 
 # ============================================
-# BLOQUE 7 de 8 — MEZCLA DE CONCEPTOS
+#! BLOQUE 7 de 8 — MEZCLA DE CONCEPTOS
 # ============================================
 
 

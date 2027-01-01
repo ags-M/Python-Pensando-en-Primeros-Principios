@@ -93,7 +93,7 @@ print("-" * 50)
 #* 📘 Refuerzo General — Ejercicios Integradores
 
 # ============================================
-# BLOQUE 6 de 8 — TUPLAS
+#! BLOQUE 6 de 8 — TUPLAS
 # ============================================
 """
 💡 Recordatorio de tuplas:

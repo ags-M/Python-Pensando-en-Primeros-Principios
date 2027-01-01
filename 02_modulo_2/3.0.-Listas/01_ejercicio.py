@@ -64,7 +64,7 @@ print("-" * 50)
 
 #* 📘 Refuerzo General — Ejercicios Integradores
 # ============================================
-# BLOQUE 1 de 8 — LISTAS + STRINGS BÁSICOS
+#! BLOQUE 1 de 8 — LISTAS + STRINGS BÁSICOS
 # ============================================
 
 

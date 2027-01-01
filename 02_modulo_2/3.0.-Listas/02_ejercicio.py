@@ -98,7 +98,7 @@ print("-" * 50)
 #* 📘 Refuerzo General — Ejercicios Integradores
 
 # ============================================
-# BLOQUE 2 de 8 — MÉTODOS DE LISTA + STRING
+#! BLOQUE 2 de 8 — MÉTODOS DE LISTA + STRING
 # ============================================
 
 

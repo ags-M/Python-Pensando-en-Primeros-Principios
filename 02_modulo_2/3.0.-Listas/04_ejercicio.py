@@ -76,7 +76,7 @@ print("-" * 50)
 #* 📘 Refuerzo General — Ejercicios Integradores
 
 # ============================================
-# BLOQUE 4 de 8 — BUCLES FOR
+#! BLOQUE 4 de 8 — BUCLES FOR
 # ============================================
 
 # --- EJERCICIO 16 ---

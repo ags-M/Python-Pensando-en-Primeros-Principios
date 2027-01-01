@@ -107,7 +107,7 @@ print("-" * 50)
 #* 📘 Refuerzo General — Ejercicios Integradores
 
 # ============================================
-# BLOQUE 5 de 8 — FILTRADO CON IF
+#! BLOQUE 5 de 8 — FILTRADO CON IF
 # ============================================
 
 

@@ -66,7 +66,7 @@ print("-" * 50)
 #* 📘 Refuerzo General — Ejercicios Integradores
 
 # ============================================
-# BLOQUE 3 de 8 — SLICING
+#! BLOQUE 3 de 8 — SLICING
 # ============================================
 
 # --- EJERCICIO 11 ---

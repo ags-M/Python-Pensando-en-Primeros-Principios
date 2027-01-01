@@ -92,7 +92,7 @@ print("-" * 50)
 #* 📘 Refuerzo General — Ejercicios Integradores
 
 # ============================================
-# BLOQUE 8 de 8 — INTEGRADORES FINALES
+#! BLOQUE 8 de 8 — INTEGRADORES FINALES
 # ============================================
 
 
