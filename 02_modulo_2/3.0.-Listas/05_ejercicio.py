@@ -115,6 +115,15 @@ print("-" * 50)
 # Dada `numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]`
 # creá una nueva lista llamada `impares` que contenga solo los impares.
 # (Usá for + if + append)
+
+numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+impares = []
+for n in numeros:
+    if n % 2 != 0:
+        impares.append(n)
+print(f"La lista de impares es: {impares}")
+
+
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
@@ -122,6 +131,15 @@ print("-" * 50)
 # --- EJERCICIO 22 ---
 # Dada `palabras = ["hola", "adios", "python", "algo", "mundo"]`
 # creá una nueva lista con las palabras que tienen más de 4 letras.
+
+palabras = ["hola", "adios", "python", "algo", "mundo"]
+mas_4 = []
+for palabra in palabras:
+    if len(palabra) > 4:
+        mas_4.append(palabra)
+print(f"La lista con palabras de mas de 4 letras es: {mas_4}")
+
+
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
