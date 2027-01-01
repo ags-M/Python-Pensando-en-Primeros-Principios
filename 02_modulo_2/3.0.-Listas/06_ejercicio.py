@@ -179,12 +179,76 @@ print("-" * 50)
 # Desempaquetá la tupla (10, 20, 30) en tres variables `a`, `b`, `c`.
 # Imprimí las tres variables.
 
+
+t = (10, 20, 30)
+a, b, c = t #! aca esta el teorico regla de oro
+
+print(f"a = {a}")
+print(f"b = {b}")
+print(f"c = {c}")
+
+
+"""
+🎯 #! La regla de oro de la asignación en Python
+Toda asignación en Python va de DERECHA a IZQUIERDA.
+
+variable = valor
+             ↑
+   lo de la derecha se EVALÚA primero
+   y el resultado se GUARDA en lo de la izquierda
+
+Siempre funciona así:
+#* Python evalúa lo que hay a la derecha del =
+#* El resultado lo guarda en lo que hay a la izquierda
+
+🔍 Apliquemos la regla a tus dos casos
+#!Caso 1: a, b, c = t ✅ (desempaquetado)
+
+t = (10, 20, 30)
+a, b, c = t
+
+Derecha: t → Python evalúa la tupla (10, 20, 30)
+Izquierda: a, b, c → tres variables esperando valores
+Resultado: Python "abre" la tupla y asigna:
+a = 10
+b = 20
+c = 30
+👉 Se llama desempaquetado (unpacking): una tupla → varias variables.
+
+#!Caso 2: t = a, b, c ❌ (hace lo contrario)
+a = 10
+b = 20
+c = 30
+t = a, b, c
+
+Derecha: a, b, c → Python evalúa los tres valores
+Izquierda: t → una sola variable
+Resultado: Python "junta" los tres valores en una tupla y la guarda en t:
+t = (10, 20, 30)
+👉 Se llama empaquetado (packing): varias variables → una tupla.
+
+---------------------------------------------------------------------------
+| CÓDIGO        | OPERACIÓN      | QUÉ HACE                               |
+|---------------|----------------|----------------------------------------|
+| a, b, c = t   | Desempaquetado | Abre una tupla en varias variables     |
+| t = a, b, c   | Empaquetado    | Junta varias variables en una tupla    |
+|-------------------------------------------------------------------------|
+
+"""
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
+
 # --- EJERCICIO 30 ---
 # Dada `t = (1, 2, 3)` y `t2 = (4, 5, 6)`
 # concatená ambas tuplas en una nueva tupla `t3` e imprimila.
+
+t = (1, 2, 3)
+t2 = (4, 5, 6)
+t3 = (t + t2)
+print(f"La tupla concatenada es: {t3}")
+
+
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
