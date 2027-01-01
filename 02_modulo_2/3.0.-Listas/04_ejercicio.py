@@ -79,10 +79,16 @@ print("-" * 50)
 # BLOQUE 4 de 8 — BUCLES FOR
 # ============================================
 
-
 # --- EJERCICIO 16 ---
 # Dada `numeros = [10, 20, 30, 40, 50]` imprimí cada número
 # multiplicado por 3 usando un for.
+
+numeros = [10, 20, 30, 40, 50]
+n_nueva = []
+for n in numeros:
+        n_nueva.append(n*3)
+print(n_nueva)
+        
 
 #--------------------------------------------
 print("-" * 50)
@@ -90,6 +96,13 @@ print("-" * 50)
 # --- EJERCICIO 17 ---
 # Dada `palabras = ("python", "es", "genial")` (tupla)
 # imprimí cada palabra junto con su longitud usando f-string.
+
+palabras = ("python", "es", "genial")
+for palabra in palabras:
+    len(palabra)
+    print(f"La palabra: '{palabra}' tiene una longuitud igual a: {len(palabra)} caracteres")
+
+
 
 #--------------------------------------------
 print("-" * 50)
@@ -99,12 +112,24 @@ print("-" * 50)
 # calculá la suma de todos usando un for con acumulador.
 # (Fuera del for, imprimí el total.)
 
+numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+acumulador = 0
+for n in numeros:
+    acumulador += n
+print(f"La suma de los numeros es igual a: {acumulador}")
+
+
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
 # --- EJERCICIO 19 ---
 # Dada `palabra = "python"` imprimí cada carácter en una línea
 # usando un for.
+
+palabra = "python"
+for letra in palabra:
+    print(f"Cada letra es: {letra}")
+
 
 #--------------------------------------------
 print("-" * 50)
@@ -113,6 +138,14 @@ print("-" * 50)
 # Dada `numeros = [5, 12, 8, 20, 3, 15, 7]`
 # contá cuántos números son mayores a 10 usando un for con contador.
 # (Fuera del for, imprimí la cantidad.)
+
+numeros = [5, 12, 8, 20, 3, 15, 7]
+i = 0
+for n in numeros:
+    if n > 10:
+        i += 1
+print(F"La cantidad de numeros mayores a 10 es: {i}")      
+
 
 #--------------------------------------------
 print("-" * 50)
