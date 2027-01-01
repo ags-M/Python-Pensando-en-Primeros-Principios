@@ -95,18 +95,69 @@ print("-" * 50)
 # ============================================
 # BLOQUE 6 de 8 — TUPLAS
 # ============================================
+"""
+💡 Recordatorio de tuplas:
+Se definen con paréntesis: t = (1, 2, 3)
+Son inmutables: no podés hacer t[0] = 99
+Soportan: indexación, slicing, count(), index(), concatenación con +
+No soportan: append, remove, sort, asignación por índice
 
+🔒 Tuplas: qué SÍ y qué NO se puede hacer
+❌ Lo que NO podés hacer (por ser inmutables)
+
+t = (1, 2, 3)
+
+t[0] = 99          # ❌ TypeError: no podés reasignar un elemento
+t.append(4)        # ❌ AttributeError: no existe append
+t.remove(2)        # ❌ AttributeError: no existe remove
+t.insert(1, 99)    # ❌ AttributeError: no existe insert
+t.sort()           # ❌ AttributeError: no existe sort
+t.pop()            # ❌ AttributeError: no existe pop
+
+
+✅ Lo que SÍ podés hacer:
+
+Podés crear tuplas NUEVAS a partir de las existentes. 
+La tupla original no se modifica, pero obtenés una nueva.
+t = (1, 2, 3)
+
+#! 1. Concatenar (crear tupla nueva)
+t2 = t + (4, 5)         # → (1, 2, 3, 4, 5)
+
+#! 2. Repetir (crear tupla nueva)
+t3 = t * 2              # → (1, 2, 3, 1, 2, 3)
+
+#! 3. Slicing (crear tupla nueva)
+t4 = t[1:]              # → (2, 3)
+
+#! 4. Convertir a lista, modificar, y volver a tupla
+lista = list(t)         # → [1, 2, 3]
+lista.append(4)         # → [1, 2, 3, 4]
+t5 = tuple(lista)       # → (1, 2, 3, 4)
+
+"""
 
 # --- EJERCICIO 26 ---
 # Creá una tupla `coordenadas` con los valores (10, 20, 30).
 # Imprimí el segundo elemento.
 
+coordenadas = (10, 20, 30)
+print(f"El segundo elemento de la tupla es: {coordenadas[1]}")
+
+
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
+
 # --- EJERCICIO 27 ---
 # Dada `t = (1, 2, 3, 4, 5, 6, 7, 8)`
 # usá slicing para obtener la sub-tupla (3, 4, 5).
+
+t = (1, 2, 3, 4, 5, 6, 7, 8)
+sub_t = t[2:5]
+print(f"La subtupla es: {sub_t}")
+
+
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
@@ -114,6 +165,12 @@ print("-" * 50)
 # --- EJERCICIO 28 ---
 # Dada `t = (1, 2, 2, 3, 2, 4)` contá cuántas veces aparece el 2
 # usando count().
+
+t = (1, 2, 2, 3, 2, 4)
+cantidad = t.count(2)
+print(f"La cantidad de apariciones es: {cantidad} veces")
+
+
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------

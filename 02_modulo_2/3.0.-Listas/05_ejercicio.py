@@ -148,12 +148,31 @@ print("-" * 50)
 # Dada `temperaturas = (22, 25, 18, 30, 15, 28, 20)` (tupla)
 # creá una nueva lista con las temperaturas menores o iguales a 22.
 
+temperaturas = (22, 25, 18, 30, 15, 28, 20)
+t_menores = []
+for t in temperaturas:
+    if t <= 22:
+        t_menores.append(t)
+print(f"La lista de t°C menores a 22 es: {t_menores}")
+
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
+
 # --- EJERCICIO 24 ---
 # Dada `texto = "abc123def456"` creá una nueva lista
 # solo con los caracteres que son dígitos (usá isdigit()).
+
+texto = "abc123def456"
+digitos = []
+
+for caracter in texto:
+    print(f"Carácter: '{caracter}' → isdigit() = {caracter.isdigit()}")
+    if caracter.isdigit():
+        digitos.append(caracter)
+
+print(f"\nResultado final: {digitos}")
+
 
 #--------------------------------------------
 print("-" * 50)
@@ -162,6 +181,33 @@ print("-" * 50)
 # Dada `nombres = ["Ana", "luis", "SOFIA", "Carlos", "maria"]`
 # creá una nueva lista con los nombres que empiezan con vocal.
 # (Pista: usá lower() y startswith() con una tupla de vocales.)
+
+# --- EJERCICIO 25 ---
+# Dada `nombres = ["Ana", "luis", "SOFIA", "Carlos", "maria"]`
+# creá una nueva lista con los nombres que empiezan con vocal.
+
+nombres = ["Ana", "luis", "SOFIA", "Carlos", "maria"]
+
+#! Paso 1: tupla con las 5 vocales (en minúscula)
+vocales = ("a", "e", "i", "o", "u")
+
+#! Paso 2: lista vacía donde guardo los que cumplen
+con_vocal = []
+
+#! Paso 3: recorro cada nombre
+for nombre in nombres:
+    #* Paso 4: convierto a minúscula para comparar sin importar el caso
+    nombre_minus = nombre.lower()
+    
+    #* Paso 5: verifico si empieza con alguna vocal
+    if nombre_minus.startswith(vocales):
+        #* Paso 6: si cumple, lo agrego a la lista resultado
+        con_vocal.append(nombre_minus)
+
+# Paso 7: imprimo el resultado (FUERA del for)
+print(f"Nombres que empiezan con vocal: {con_vocal}")
+
+
 
 #--------------------------------------------
 print("-" * 50)
