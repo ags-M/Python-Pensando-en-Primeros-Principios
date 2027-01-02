@@ -101,6 +101,13 @@ print("-" * 50)
 # calculá el promedio usando un for con acumulador y len().
 # (Recordá: el promedio se calcula FUERA del for.)
 
+notas = (8, 7, 9, 6, 10, 8, 7)
+suma = 0
+for n in notas:
+    suma += n
+promedio = suma / len(notas)
+print(f"El promedio de las notas es: {promedio:.2f}")
+
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
@@ -108,6 +115,19 @@ print("-" * 50)
 # Dada `ventas = [1500, 2300, 1800, 2100, 1900, 2500]`
 # calculá: total, promedio, y el mes con mayor venta.
 # Para el mes, usá max() e index(), y recordá sumar 1 al índice.
+
+ventas = [1500, 2300, 1800, 2100, 1900, 2500]
+total = 0
+for v in ventas:
+    total += v
+promedio = total / len(ventas)
+print(f"El total de las ventas es: {total} y el promedio de ventas es: {promedio:.2f}")
+mes_mayor = max(ventas)
+print(f"El mes con mayor ingreso es de: {mes_mayor}")
+indice = ventas.index(mes_mayor) + 1
+print(f"El mes de referencia con mayor ingreso fue el: {indice} ")
+
+
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
@@ -116,6 +136,31 @@ print("-" * 50)
 # Dada `palabras = ("python", "java", "c", "javascript", "go")` (tupla)
 # encontrá la palabra más larga usando max() con key=len.
 # Imprimí la palabra y su longitud.
+"""
+🎯 Ejercicio 38 — Palabra más larga con max() y key=len:
+💡 Concepto clave antes de que lo intentes
+La función max() normalmente devuelve el valor más grande con enteros:
+max([3, 1, 4, 1, 5])  → #! salida 5
+
+PERO cuando se trabaja con strings, max() los compara alfabéticamente, #! NO por longitud:
+python
+max(["python", "java", "c"])  →  "python"  (#* por orden alfabético, NO por largo)
+
+ENTONCES Para decirle a max() qué criterio usar, se usa el parámetro key=:
+
+"""
+palabras = ("python", "java", "c", "javascript", "go")
+
+#! Paso 1: encontrá la palabra más larga usando max() con key=len
+palabra_mas_larga = max(palabras, key=len)
+
+#! Paso 2: imprimí la palabra
+print(f"La palabra mas larga es: {palabra_mas_larga}")
+
+#! Paso 3: imprimí también su longitud usando len()
+mas_larga = len(palabra_mas_larga)
+print(f"La palabra mas larga tiene: {mas_larga} caracteres")
+
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
