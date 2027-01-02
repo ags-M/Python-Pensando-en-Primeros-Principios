@@ -169,6 +169,12 @@ print("-" * 50)
 # Dada `numeros = [5, 2, 8, 1, 9, 3, 7, 4, 6]`
 # devolvé una nueva lista con los 3 números más grandes.
 # (Pista: usá sorted() y slicing con índices negativos [-3:].)
+
+numeros = [5, 2, 8, 1, 9, 3, 7, 4, 6]
+lista_ordenada = sorted(numeros)
+nueva = lista_ordenada[-3:]
+print(f"Los tres numeros mas grandes son: {nueva}")
+
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
@@ -179,6 +185,17 @@ print("-" * 50)
 # calculá el promedio de cada alumno e imprimí:
 # "Ana: 8.00", "Luis: 7.00", "Sofía: 9.67"
 # (Usá un for, un acumulador interno, y f-string con formato .2f)
+
+alumnos = (("Ana", (8, 9, 7)), ("Luis", (6, 7, 8)), ("Sofía", (10, 9, 10)))
+
+for nombre, notas in alumnos:
+    suma = 0
+    for nota in notas:
+        suma = suma + nota
+    promedio = suma / len(notas)
+    print(f"{nombre}: {promedio:.2f}")
+
+
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
